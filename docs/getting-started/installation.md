@@ -7,7 +7,7 @@
 | Minecraft | `1.21.1` | Base game |
 | NeoForge | `>= 21.1.247` | Mod loader |
 | **Create** | Required | Crafting & in-game Ponder tutorials |
-| **Create: Electro Energetics** | Required | Supplies AC power to studio and broadcast gear |
+| **Create: Electro Energetics** | Required | Supplies power to studio and broadcast gear |
 
 ## Optional Integrations
 

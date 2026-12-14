@@ -6,7 +6,7 @@ The studio-side ENG wireless base station that receives remote cameras, micropho
 
 ## Power
 
-**`100–350 V` AC** power required.
+**`100–350 V`** power required.
 
 ## How to Use
 

@@ -355,6 +355,7 @@ function goToNode(item: string) {
           :y="node.y + ((node.h || 48) - 24) / 2"
           width="24"
           height="24"
+          preserveAspectRatio="xMidYMid meet"
           style="image-rendering: pixelated"
         />
         <text

@@ -2,11 +2,11 @@
 
 <ItemCard id="field_transmitter" />
 
-AC 전원으로 작동하는 장거리 현장 취재(ENG) 중계기(최대 **`180 m`**)로, 무선 카메라·마이크 또는 직결한 [방송 카메라](/ko/items/camera) 신호를 스튜디오 [방송용 수신기](/ko/items/broadcast_receiver)로 보냅니다.
+전원으로 작동하는 장거리 현장 취재(ENG) 중계기(최대 **`180 m`**)로, 무선 카메라·마이크 또는 직결한 [방송 카메라](/ko/items/camera) 신호를 스튜디오 [방송용 수신기](/ko/items/broadcast_receiver)로 보냅니다.
 
 ## 전력
 
-**`100~350 V` AC** 전원 필요.
+**`100~350 V`** 전원 필요.
 
 ## 사용 방법
 

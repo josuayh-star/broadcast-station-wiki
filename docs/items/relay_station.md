@@ -6,12 +6,12 @@ Picks up over-the-air broadcasts from a wired [TV Antenna](/items/tv_antenna) an
 
 ## Power
 
-**`80–30,000 V` AC** (cycles `100 W–100 kW` tiers for TV, capped at `10 kW` on FM; exceeding `30,000 V` causes overheating and explosion).
+**`80–30,000 V`** (exceeding `30,000 V` causes overheating and explosion).
 
 ## How to Use
 
 * Place on a hilltop or tower and wire a [TV Antenna](/items/tv_antenna) into it with [Standard Cable](/items/broadcast_cable). *(Only TV Antenna inputs are accepted.)*
-* **`Right-click`** (empty hand) to open the console: click the top-right power button to cycle output tiers, and check the live `CH 1–13` bar and voltage readout.
+* **`Right-click`** (empty hand) to open the console: click the top-right button to adjust output range, and check the live `CH 1–13` bar and voltage readout.
 * Configure up to **6 slots**: toggle `ON/OFF`, switch `TV/FM`, and adjust `IN` and `OUT` channels/frequencies with `-` / `+`.
 * **`Shears + Right-click`** to cut and retrieve the connected antenna cable.
 

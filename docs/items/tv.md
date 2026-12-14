@@ -6,7 +6,7 @@ Displays over-the-air **VHF (`CH 1–13`)**, [Cable TV (CATV)](/guides/cable-tv)
 
 ## Power
 
-**`100–350 V` AC** power required (exceeding `350 V` causes overheating and destroys the TV).
+**`100–350 V`** power required (exceeding `350 V` causes overheating and destroys the TV).
 
 ## How to Use
 

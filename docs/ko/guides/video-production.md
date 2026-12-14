@@ -6,7 +6,7 @@
 
 ## 스튜디오 구성 순서
 
-1. **카메라 전원 공급**: 각 [방송 카메라](/ko/items/camera)에 **100~350V AC**(**220V** 권장) 전력을 연결합니다.
+1. **카메라 전원 공급**: 각 [방송 카메라](/ko/items/camera)에 **100~350V** 전력을 연결합니다.
 2. **스위처 입력 배선**: [비디오 스위처](/ko/items/video_switcher)에 [방송 카메라](/ko/items/camera), [테이프 데크](/ko/items/mc_player), [VCR](/ko/items/vcr), [방송용 수신기](/ko/items/broadcast_receiver) 등 최대 **8개**의 영상 소스를 연결합니다.
 3. **스튜디오 오디오 추가**: [사운드 믹서](/ko/items/sound_mixer)를 스위처에 연결하면 비디오 슬롯을 차지하지 않고 전용 오디오 단자로 자동 연결됩니다.
 4. **출력 배선**: 스위처 출력을 [방송 송출기](/ko/items/transmitter), [방송 컴퓨터](/ko/items/computer), [자동 자막기](/ko/items/auto_ticker) 또는 스튜디오 표시 장치로 연결합니다.

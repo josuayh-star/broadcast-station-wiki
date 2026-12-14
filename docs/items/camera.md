@@ -6,7 +6,7 @@ Captures a live 3D video feed for TV broadcasting and can record footage directl
 
 ## Power
 
-100–350V AC (220V recommended; explodes above 350V)
+100–350V (explodes above 350V)
 
 ## How to Use
 

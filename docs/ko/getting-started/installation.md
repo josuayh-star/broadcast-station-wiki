@@ -7,7 +7,7 @@
 | Minecraft | `1.21.1` | 기반 게임 |
 | NeoForge | `>= 21.1.247` | 모드 로더 |
 | **Create** | 필수 | 조합 및 인게임 Ponder 튜토리얼 |
-| **Create: Electro Energetics** | 필수 | 방송국 장비 AC 전력 공급 |
+| **Create: Electro Energetics** | 필수 | 방송국 장비 전력 공급 |
 
 ## 선택 연동 모드
 

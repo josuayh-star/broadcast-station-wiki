@@ -6,7 +6,7 @@ Eye-level angled glass script display that lets anchors read lines while looking
 
 ## Power
 
-100–350V AC (glows softly when powered; shows `NO POWER` below 100V)
+100–350V (glows softly when powered; shows `NO POWER` below 100V)
 
 ## How to Use
 

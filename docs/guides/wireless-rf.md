@@ -1,19 +1,8 @@
 # Wireless RF & Transmitters
 
-Broadcast Station has two wireless systems: **Public Terrestrial Broadcasts** (`CH 1–13` VHF TV and `88.0–108.0 MHz` FM Radio) and **ENG Field Links** for sending live outdoor camera/mic feeds back to your studio. Use the [Portable RF Field Meter](/items/rf_meter) anytime to check signal strength and spot interference.
+Broadcast Station has two wireless systems: **Wireless Broadcasts** (`CH 1–13` TV and `88.0–108.0 MHz` FM Radio) and **Field Reporting Links** for sending live outdoor camera/mic feeds back to your studio. Use the [Portable RF Field Meter](/items/rf_meter) anytime to check signal strength and spot interference.
 
 <WiringDiagram id="wireless-rf" />
-
-## Broadcast Power Tiers & Voltage
-
-[Broadcast Transmitters](/items/transmitter) accept **`80–35,000 V` AC**, and [Broadcast Relays](/items/relay_station) accept **`80–30,000 V` AC**. Exceeding the voltage limit causes overheating and explosions, while low voltage (`80–110 V`) reduces output range.
-
-| Mode | Power Tiers (RF Output → Base Range / Grid Draw) |
-| --- | --- |
-| **VHF TV (`CH 1–13`)** | `100 W` (`85 m` / `220 W`) · `1 kW` (`320 m` / `2,000 W`) · `10 kW` (`1,200 m` / `18,000 W`) · `50 kW` (`4,200 m` / `85,000 W`) · `100 kW` (`8,500 m` / `165,000 W`) |
-| **FM Radio (`88.0–108.0 MHz`)** | `10 W` (`~33 m` / `25 W`) · `50 W` (`~83 m` / `110 W`) · `100 W` (`~123 m` / `220 W`) · `300 W` (`~232 m` / `620 W`) · `500 W` (`~311 m` / `1,000 W`) · `1 kW` (`~464 m` / `2,000 W`) · `3 kW` (`~873 m` / `5,600 W`) · `5 kW` (`~1.2 km` / `9,200 W`) · `10 kW` (`~1.7 km` / `18,000 W`) |
-
-FM mode caps at **`10 kW`**, reaches farther per watt than TV, and penetrates walls and bad weather better.
 
 ## Extending Range & Reducing Interference
 

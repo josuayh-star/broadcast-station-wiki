@@ -6,7 +6,7 @@ A tabletop receiver block that tunes **`88.0–108.0 MHz`** FM broadcasts and pl
 
 ## Power
 
-**`80–350 V` AC** plus a built-in **`40 min`** backup battery (automatically recharges to full in **`2 min`** when AC is connected).
+**`80–350 V`** plus a built-in **`40 min`** backup battery (automatically recharges to full in **`2 min`** when is connected).
 
 ## How to Use
 

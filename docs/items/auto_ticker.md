@@ -6,7 +6,7 @@ Master control character generator that adds automated weather alerts, scheduled
 
 ## Power
 
-100–350V AC (cuts off signal and overlays below 100V)
+100–350V (cuts off signal and overlays below 100V)
 
 ## How to Use
 

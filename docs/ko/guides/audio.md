@@ -18,14 +18,14 @@ Broadcast Station의 음향 장비를 사용하면 플레이어의 실시간 음
 | [휴대용 무선 마이크](/ko/items/wireless_mic) | 휴대용 취재 무선 마이크 | 수음 **4.5블록** · 배터리 **45분** | 배터리 |
 | [착용형 바디팩 무선 마이크](/ko/items/bodypack_mic) | 가슴 착용형 기자용 마이크 | 타인 **4.5블록** / 착용자 상시 · 배터리 **60분** | 배터리 |
 | [사운드 믹서](/ko/items/sound_mixer) | 8채널 믹싱 콘솔 | **입력 8채널** (`0%~200%`) + 마스터 (`0%~200%`) | 불필요 |
-| [스튜디오 효과음 사운드 패드](/ko/items/sound_pad) | 생방송 효과음·테이프 사운드보드 | **내장 효과음 8종** + **커스텀 테이프 4슬롯** | **100~350V AC** |
+| [스튜디오 효과음 사운드 패드](/ko/items/sound_pad) | 생방송 효과음·테이프 사운드보드 | **내장 효과음 8종** + **커스텀 테이프 4슬롯** | **100~350V** |
 
 ## 스튜디오 연결 순서
 
 1. **[사운드 믹서](/ko/items/sound_mixer)에 입력 연결:** [일반 케이블](/ko/items/broadcast_cable)(또는 [동축 케이블](/ko/items/coaxial_cable))로 마이크, [스튜디오 효과음 사운드 패드](/ko/items/sound_pad), [방송용 수신기](/ko/items/broadcast_receiver) 오디오 출력, [테이프 데크](/ko/items/mc_player), [VCR](/ko/items/vcr), [방송 컴퓨터](/ko/items/computer)를 연결하세요.
    - 마이크는 [비디오 스위처](/ko/items/video_switcher)에 직접 꽂을 수 없으므로 반드시 [사운드 믹서](/ko/items/sound_mixer)나 [방송 컴퓨터](/ko/items/computer)를 거쳐야 합니다.
 2. **믹서 출력 연결:** 사운드 믹서 출력을 [비디오 스위처](/ko/items/video_switcher)(오디오 입력), [방송 컴퓨터](/ko/items/computer), [방송 송출기](/ko/items/transmitter), [VCR](/ko/items/vcr), [실내방송 스피커](/ko/items/pa_speaker)로 연결하세요.
-3. **사운드 패드 전원 공급:** [스튜디오 효과음 사운드 패드](/ko/items/sound_pad)를 사용한다면 **100~350V AC** 전원을 연결하세요.
+3. **사운드 패드 전원 공급:** [스튜디오 효과음 사운드 패드](/ko/items/sound_pad)를 사용한다면 **100~350V** 전원을 연결하세요.
 
 ## 실전 팁
 

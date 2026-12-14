@@ -6,7 +6,7 @@ An inline cut-off switch for both [Indoor PA System](/guides/pa-system) / studio
 
 ## Power
 
-**None** — passive switch requiring no AC power.
+**None** — passive switch requiring no power.
 
 ## How to Use
 

@@ -40,6 +40,7 @@
 .bs-item-icon-box img {
   width: 48px;
   height: 48px;
+  object-fit: contain;
 }
 
 .bs-item-meta {
@@ -155,6 +156,7 @@
 .bs-slot img {
   width: 28px;
   height: 28px;
+  object-fit: contain;
 }
 
 .bs-slot-label {
@@ -190,6 +192,7 @@
 .bs-result-slot img {
   width: 36px;
   height: 36px;
+  object-fit: contain;
 }
 
 .bs-result-count {
@@ -239,6 +242,7 @@
   width: 32px;
   height: 32px;
   flex-shrink: 0;
+  object-fit: contain;
 }
 
 .bs-grid-card-name {

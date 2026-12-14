@@ -6,11 +6,11 @@ Turns a wired studio feed, [TV Antenna](/items/tv_antenna) input, or wireless ai
 
 ## Power
 
-**100–350V AC** (stops transmitting below 100V; overheats above 350V).
+**100–350V** (stops transmitting below 100V; overheats above 350V).
 
 ## How to Use
 
-- Supply **100–350V AC** power to its terminals.
+- Supply **100–350V** power to its terminals.
 - Wire a studio source or [TV Antenna](/items/tv_antenna) into its input, or open its menu and choose **Input: OTA Air Pickup** to relay a wireless channel when placed with clear sky overhead.
 - Connect its output to your CATV network with [Standard Cable](/items/broadcast_cable) or [Coaxial Cable](/items/coaxial_cable).
 - **Right-click** with an empty hand to set the **Output Cable Channel (CH 1–13)**, input mode, and **OTA RX Channel**.

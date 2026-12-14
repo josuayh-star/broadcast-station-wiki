@@ -6,7 +6,7 @@ Tune into live and recorded broadcasts with [CRT TVs](/items/tv), [TV Antennas](
 
 ## Watching CRT TV
 
-The [CRT TV](/items/tv) runs on **`100–350 V` AC** power and receives terrestrial VHF (`CH 1–13`), [Cable TV (CATV)](/guides/cable-tv), direct studio feeds, or a [VCR Deck](/items/vcr) (`CH 14`).
+The [CRT TV](/items/tv) runs on **`100–350 V`** power and receives terrestrial VHF (`CH 1–13`), [Cable TV (CATV)](/guides/cable-tv), direct studio feeds, or a [VCR Deck](/items/vcr) (`CH 14`).
 
 * **Empty-Hand Controls**:
   * `Shift + Right-click`: Toggle TV power ON/OFF (`Right-click` also turns it ON when off).
@@ -25,7 +25,7 @@ Both FM radios tune across **`88.0–108.0 MHz`** in `0.1 MHz` steps (`Right-cli
 
 | Receiver | Power & Battery | Audio & Features |
 | --- | --- | --- |
-| **[FM Radio](/items/radio)** | `80–350 V` AC + `40 min` backup battery (`2 min` AC recharge) | 3D speaker audio for nearby players; supports [TV Antenna](/items/tv_antenna) (`+40%` outdoor) & cable audio output; `Shift + Right-click` power |
+| **[FM Radio](/items/radio)** | `80–350 V` + `40 min` backup battery (`2 min` recharge) | 3D speaker audio for nearby players; supports [TV Antenna](/items/tv_antenna) (`+40%` outdoor) & cable audio output; `Shift + Right-click` power |
 | **[Portable FM Radio](/items/portable_radio)** | `40 min` battery (recharge at [Battery Charging Station](/items/battery_charger)) | Personal audio heard only by you while held in Main Hand or Offhand |
 
 Strong FM signals produce crisp, static-free audio and suppress weaker overlapping stations; weak or colliding signals add white noise.

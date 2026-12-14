@@ -2,11 +2,11 @@
 
 <ItemCard id="field_transmitter" />
 
-An AC-powered long-range ENG relay (`180 m` range) that sends remote wireless cameras, wireless mics, or a cabled [Studio Camera](/items/camera) back to a studio [Broadcast Receiver](/items/broadcast_receiver).
+An -powered long-range ENG relay (`180 m` range) that sends remote wireless cameras, wireless mics, or a cabled [Studio Camera](/items/camera) back to a studio [Broadcast Receiver](/items/broadcast_receiver).
 
 ## Power
 
-**`100–350 V` AC** constant power required.
+**`100–350 V`** constant power required.
 
 ## How to Use
 

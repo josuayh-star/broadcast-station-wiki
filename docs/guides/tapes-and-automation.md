@@ -17,13 +17,13 @@ A **[Recorded Tape](/items/recorded_tape)** has no crafting recipe—start with 
 | Feature | [VCR Deck](/items/vcr) | [Tape Deck](/items/mc_player) |
 | :--- | :--- | :--- |
 | **Role** | Home TV recording & single-tape playback | Studio 6-slot playback & 24h automation |
-| **Power** | Powered by connected TV or studio device | **100–350V AC** |
+| **Power** | Powered by connected TV or studio device | **100–350V** |
 | **Tape Slots** | 1 slot (Blank or Recorded) | 6 slots (Recorded Tapes only) |
 | **Playback** | Outputs to TV **Channel 14** or wired cable | Continuous playback with **Repeat One**, **Play Next**, **Shuffle**, or **Freeze Frame** modes |
 
 ## 24-Hour Automation ([Broadcast Computer](/items/computer))
 
-The **Broadcast Computer** (`100–350V AC`) manages up to **10 input lines (`LINE 1–10`)** and switches between them automatically across Minecraft's 20-minute day cycle (**1 in-game hour = 50 real-world seconds**).
+The **Broadcast Computer** (`100–350V`) manages up to **10 input lines (`LINE 1–10`)** and switches between them automatically across Minecraft's 20-minute day cycle (**1 in-game hour = 50 real-world seconds**).
 
 - **Wiring**: Connect **[Tape Decks](/items/mc_player)**, Cameras, Mixers, Microphones, or **[Auto Tickers](/items/auto_ticker)** to `LINE 1–10`, and wire the Computer's **OUTPUT** to your **[Broadcast Transmitter](/items/transmitter)** or **[Cable TV Modulator](/items/cable_broadcaster)**.
 - **Chunk Loading**: While powered, the Computer automatically keeps its own chunk and all connected `LINE 1–10` studio chunks loaded.

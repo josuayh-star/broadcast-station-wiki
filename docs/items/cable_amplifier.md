@@ -6,11 +6,11 @@ A bidirectional trunk booster that restores weakened [Cable TV (CATV)](/guides/c
 
 ## Power
 
-**80–350V AC** (blocks all downstream CATV signals if power drops below 80V; overheats above 350V).
+**80–350V** (blocks all downstream CATV signals if power drops below 80V; overheats above 350V).
 
 ## How to Use
 
-- Place the amplifier along a long CATV trunk and connect **80–350V AC** power.
+- Place the amplifier along a long CATV trunk and connect **80–350V** power.
 - Wire both sides (signals pass in either direction) to CATV devices such as [Cable TV Modulators](/items/cable_broadcaster), [Cable Connectors](/items/cable_connector), [Broadcast Line Breakers](/items/line_breaker), or [CRT TVs](/items/tv).
 - **Right-click** with an empty hand to inspect active channels and signal percentages passing through.
 

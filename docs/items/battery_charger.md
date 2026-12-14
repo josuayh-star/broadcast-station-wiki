@@ -6,7 +6,7 @@ A **4-bay rapid charger** that recharges all portable and wireless Broadcast Sta
 
 ## Power
 
-`80V–350V` AC (overheats and explodes above `350V` AC).
+`80V–350V` (overheats and explodes above `350V`).
 
 ## How to Use
 

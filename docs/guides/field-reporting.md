@@ -9,19 +9,19 @@ Broadcast Station supports live **Electronic News Gathering (ENG)** outside the 
 Field cameras and mics connect either directly to a [Broadcast Receiver](/items/broadcast_receiver) (`4` video outputs `V1`–`V4`, `4` audio outputs `A1`–`A4`) or through a field relay:
 
 - **Direct to Receiver**: up to **`96m`** in open air.
-- **Via Relay**: up to **`72m`** from camera/mic to the relay, then **`180m`** from a [Broadcast Field Transmitter](/items/field_transmitter) (`100V–350V` AC; directional when wall-mounted) or **`120m`** from a [Portable Broadcast Transmitter](/items/portable_transmitter) (works placed or carried).
+- **Via Relay**: up to **`72m`** from camera/mic to the relay, then **`180m`** from a [Broadcast Field Transmitter](/items/field_transmitter) (`100V–350V`; directional when wall-mounted) or **`120m`** from a [Portable Broadcast Transmitter](/items/portable_transmitter) (works placed or carried).
 - **Signal Loss**: Solid blocks and rain or thunderstorms shorten effective wireless range. Action-bar alerts warn when signal gets weak or drops.
 
 ## Quick Field Workflow
 
-1. **Wire the Receiver**: Power a [Broadcast Receiver](/items/broadcast_receiver) (`100V–350V` AC), connect its **Video OUT** (left) to a [Video Switcher](/items/video_switcher) or [Broadcast Computer](/items/computer), and its **Audio OUT** (right) to a [Sound Mixer](/items/sound_mixer).
+1. **Wire the Receiver**: Power a [Broadcast Receiver](/items/broadcast_receiver) (`100V–350V`), connect its **Video OUT** (left) to a [Video Switcher](/items/video_switcher) or [Broadcast Computer](/items/computer), and its **Audio OUT** (right) to a [Sound Mixer](/items/sound_mixer).
 2. **Pair Gear**: Hold a camera or mic and **Right-click** the Receiver (or relay, after pairing the relay to the Receiver), or use **Auto Scan** inside the Receiver menu.
 3. **Equip & Monitor**: Wear the [Wearable Bodypack Wireless Mic](/items/bodypack_mic) in your **Chest** slot (`M` to mute) and the [Field Reporter Earpiece](/items/reporter_earpiece) in your **Head** slot (`K` / `Shift + K` for `CH 1`–`CH 13`, `J` to mute).
 4. **Go Live**: Hold the [Handheld Wireless Camera](/items/wireless_camera) (`Shift + Right-click` to toggle ON/OFF, `Right-click` for viewfinder, scroll to zoom).
 
 ## Batteries & Rapid Charging
 
-All portable gear starts at `100%` and turns off or mutes at `0%`. Place up to `4` items in a powered [Battery Charging Station](/items/battery_charger) (`80V–350V` AC) to recharge at **`24x` speed**:
+All portable gear starts at `100%` and turns off or mutes at `0%`. Place up to `4` items in a powered [Battery Charging Station](/items/battery_charger) (`80V–350V`) to recharge at **`24x` speed**:
 
 | Item | Runtime / Uses | Full Charge (`0%` → `100%`) |
 | --- | --- | --- |

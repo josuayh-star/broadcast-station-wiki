@@ -6,7 +6,7 @@ A 6-slot studio cassette player built for continuous playback and **[Broadcast C
 
 ## Power
 
-100–350V AC (stops after a 3-second grace period if power drops below 100V).
+100–350V (stops after a 3-second grace period if power drops below 100V).
 
 ## How to Use
 

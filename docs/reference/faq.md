@@ -3,10 +3,10 @@
 ## Power Problems
 
 ### Device says `No Electrical Power` or won't turn on
-- Check that your Electro Energetics line supplies at least **100V AC** (or **80V AC** for amplifiers, battery chargers, radios, and transmitters) and connects to both terminals on the block.
+- Check that your Electro Energetics line supplies at least **100V** (or **80V** for amplifiers, battery chargers, radios, and transmitters) and connects to both terminals on the block.
 
 ### Equipment smoked and exploded
-- Voltage went over **350V AC** on standard studio/home gear (or over **30kV** on a Relay / **35kV** on a Transmitter). Step your power down to **220V AC** using a transformer.
+- Voltage went over **350V** on standard studio/home gear (or over **30kV** on a Relay / **35kV** on a Transmitter). Lower your voltage within the safe range using a transformer.
 
 ## Wiring & Connections
 
@@ -25,7 +25,7 @@
 ## Signal & Reception
 
 ### TV shows `No Signal` or heavy static
-- Confirm the [Broadcast Transmitter](/items/transmitter) has power, matches the TV's **CH 1–13**, and has enough power tier for the distance.
+- Confirm the [Broadcast Transmitter](/items/transmitter) has power, matches the TV's **CH 1–13**, and has enough output range for the distance.
 - Place a [TV Antenna](/items/tv_antenna) outdoors on a roof and wire it to the TV.
 - If two transmitters share the same channel nearby, check with a [Portable RF Field Meter](/items/rf_meter) and change one channel—or switch to wired [Cable TV](/guides/cable-tv).
 

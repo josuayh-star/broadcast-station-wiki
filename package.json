@@ -5,13 +5,15 @@
   "type": "module",
   "description": "Official bilingual (EN/KO) wiki for the Broadcast Station Minecraft mod",
   "scripts": {
-    "extract": "node scripts/extract.mjs",
+    "extract": "node scripts/extract.mjs && node scripts/render-icons.mjs",
+    "render-icons": "node scripts/render-icons.mjs",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs"
   },
   "devDependencies": {
     "adm-zip": "^0.5.16",
+    "pngjs": "^7.0.0",
     "vitepress": "^1.6.3",
     "vue": "^3.5.13"
   }

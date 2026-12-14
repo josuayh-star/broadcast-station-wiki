@@ -6,7 +6,7 @@ The **Indoor PA (Public Address) System** plays live voice announcements, backgr
 
 ## Cable-Powered Wiring
 
-- **No AC Wires Needed**: [Indoor PA Speakers](/items/pa_speaker) have no power terminals—each speaker is powered directly over the connected audio cable.
+- **No Wires Needed**: [Indoor PA Speakers](/items/pa_speaker) have no power terminals—each speaker is powered directly over the connected audio cable.
 - **Daisy-Chain & Branch**: Wire from an audio source into your first speaker, then chain from speaker to speaker (`PA Speaker → PA Speaker`), or split runs with [Cable Connectors](/items/cable_connector) and [Broadcast Line Breakers](/items/line_breaker).
 - **CATV Amplifier Note**: [CATV Signal Amplifiers](/items/cable_amplifier) are strictly for Cable TV lines and cannot connect to microphones or PA speakers. Always wire PA speakers from your [Sound Mixer](/items/sound_mixer) or audio source.
 

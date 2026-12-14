@@ -6,7 +6,7 @@ A 10-input Master Control router and 24-hour scheduler that automates your stati
 
 ## Power
 
-100–350V AC
+100–350V
 
 ## How to Use
 

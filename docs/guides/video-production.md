@@ -6,7 +6,7 @@ Build a multi-camera TV studio with live 3D camera feeds, instant production cut
 
 ## Studio Setup
 
-1. **Power your cameras**: Supply **100–350V AC** (**220V** recommended) to each [Studio Camera](/items/camera).
+1. **Power your cameras**: Supply **100–350V** to each [Studio Camera](/items/camera).
 2. **Wire inputs to the switcher**: Connect up to **8** video sources ([Studio Camera](/items/camera), [Tape Deck](/items/mc_player), [VCR Deck](/items/vcr), or [Broadcast Receiver](/items/broadcast_receiver)) to a [Video Switcher](/items/video_switcher).
 3. **Add studio audio**: Wire a [Sound Mixer](/items/sound_mixer) into the switcher—it automatically uses the dedicated audio slot without taking one of the 8 video channels.
 4. **Wire the output**: Connect the switcher's output to a [Broadcast Transmitter](/items/transmitter), [Broadcast Computer](/items/computer), [Auto Ticker](/items/auto_ticker), or studio signage.

@@ -6,8 +6,8 @@ Broadcast Station's lighting system pairs ceiling-mounted dual fixtures with wal
 
 | Device | Role | Range / Limits | Power |
 | --- | --- | --- | --- |
-| [Studio & Stage Ceiling Light](/items/studio_light) | Dual PAR + Fresnel ceiling light | Groups `#1–#8` · Tilt `0°–75°` · Dimmer `10%–100%` | **100–350V AC** |
-| [Lighting Control Console](/items/lighting_controller) | Wall-mounted group controller | **96 blocks** radius · Saves last scene | **100–350V AC** |
+| [Studio & Stage Ceiling Light](/items/studio_light) | Dual PAR + Fresnel ceiling light | Groups `#1–#8` · Tilt `0°–75°` · Dimmer `10%–100%` | **100–350V** |
+| [Lighting Control Console](/items/lighting_controller) | Wall-mounted group controller | **96 blocks** radius · Saves last scene | **100–350V** |
 | [Wireless Lighting Remote](/items/lighting_remote) | Handheld group controller | **96 blocks** radius · **300 uses** per charge | Rechargeable battery |
 
 ## Studio Mode vs. Stage Mode
@@ -18,7 +18,7 @@ Broadcast Station's lighting system pairs ceiling-mounted dual fixtures with wal
 
 ## Setup & Group Control
 
-1. **Mount & power lights:** Place [Studio & Stage Ceiling Lights](/items/studio_light) overhead and wire **100–350V AC** to the top terminals.
+1. **Mount & power lights:** Place [Studio & Stage Ceiling Lights](/items/studio_light) overhead and wire **100–350V** to the top terminals.
 2. **Assign groups (`#1–#8`):** `Shift + Right-click` a ceiling light with an empty hand to cycle its group (`#1`–`#8`).
 3. **Control scenes:** Open a powered [Lighting Control Console](/items/lighting_controller) or hold a [Wireless Lighting Remote](/items/lighting_remote) and Right-click, pick `Target: ALL` or `Group: #1–#8`, adjust settings, and transmit within **96 blocks**.
 4. **Optional ON AIR linking:** Enable `OnAir Link: ON` in the console so lights turn on automatically whenever your station is live on air and turn off when you go off air.
