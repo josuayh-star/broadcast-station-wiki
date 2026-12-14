@@ -43,7 +43,6 @@ const REGISTERED_ITEMS = [
   // Cable TV (CATV)
   { id: 'cable_broadcaster', type: 'block', category: 'catv', hasMenu: false },
   { id: 'cable_amplifier', type: 'block', category: 'catv', hasMenu: false },
-  { id: 'catv_connector', type: 'block', category: 'catv', hasMenu: false, legacy: true },
 
   // Indoor PA System
   { id: 'pa_speaker', type: 'block', category: 'pa', hasMenu: false },
@@ -398,8 +397,9 @@ function main() {
     for (const tk of tooltipKeys) {
       const enVal = stripMcCodes(modEn[tk])
       const koVal = stripMcCodes(modKo[tk])
-      if (enVal) tooltipsEn.push(enVal)
-      if (koVal) tooltipsKo.push(koVal)
+      const hasPlaceholder = (s) => /%[0-9]+\$[sd]|%[sd]/.test(s)
+      if (enVal && !hasPlaceholder(enVal)) tooltipsEn.push(enVal)
+      if (koVal && !hasPlaceholder(koVal)) tooltipsKo.push(koVal)
     }
 
     const iconEntry = resolveIconEntry(zip, reg.id)

@@ -2,28 +2,25 @@
 
 <ItemCard id="on_air_sign" />
 
-## Overview & How to Use
+Wall-mounted studio warning sign that lights up brightly only when its connected circuit is actively broadcasting live on air.
 
-The **ON AIR Sign** is a wall-mounted studio indicator lamp that lights up automatically whenever the broadcast signal line it sits on is actively transmitting live on air.
+## Power
 
-- **Placement**: Mounts flat on walls (aligns to the clicked horizontal wall face, or faces toward you when placed on a floor/top face).
-- **Wiring**: Wire the sign **inline** between a studio source ([Studio Camera](/items/camera), [Sound Mixer](/items/sound_mixer), [Video Switcher](/items/video_switcher), [Broadcast Computer](/items/computer), etc.) and downstream transmission gear—or branch it from an output/connector—using [Standard Cable](/items/broadcast_cable). It supports **1 input** and **multiple output targets**.
-- **Retrieve Cables**: **Right-click** with Shears to disconnect and retrieve all cables attached to the sign.
+None (passive cable-signal indicator; lights up brightly when live)
 
-## Power & Electrical Specs
+## How to Use
 
-The **ON AIR Sign** is a passive cable-signal indicator and **does not require AC electrical power**. When lit (`LIT = true`), it emits **light level 14**.
+- **Mount**: Place flat on a studio wall (or on a floor facing toward you).
+- **Wire**: Connect inline between studio gear and your transmitter—or branch from an output—using [Standard Cable](/items/broadcast_cable). Supports **1** input and **multiple** outputs.
+- **Unwire**: **Right-click** with Shears to disconnect and retrieve cables.
 
-## Technical Specs & Mechanics
+## Tips
 
-- **Strict Live-Circuit Detection**: The sign does **not** light up just because an upstream camera or deck is turned on, nor if connected to a [CRT TV](/items/tv) (TVs are excluded consumers). It illuminates **only** when its verified signal path reaches an actively broadcasting [Broadcast Transmitter](/items/transmitter), [Broadcast Relay](/items/relay_station), or [Cable TV Modulator](/items/cable_broadcaster)—and respects active channel selection on [Video Switchers](/items/video_switcher), active lines on [Broadcast Computers](/items/computer), unmuted channels on [Sound Mixers](/items/sound_mixer), powered [Auto Tickers](/items/auto_ticker), and open [Broadcast Line Breakers](/items/line_breaker).
-- **Signal Pass-Through**: Passes the studio video/audio signal and root source reference cleanly through to any downstream devices connected to its outputs.
-- **Advancement**: Lighting up an ON AIR Sign for the first time grants **Going in 5! 4! 3!...**.
+- Unlike simple power lamps, it stays off if a [Video Switcher](/items/video_switcher) cuts to another channel, a [Sound Mixer](/items/sound_mixer) channel is muted, or a [Broadcast Line Breaker](/items/line_breaker) is open.
 
-## Related Pages
+## Related
 
-- [Graphics, CG & Signage Guide](/guides/graphics)
+- [Graphics, CG & Signage](/guides/graphics)
 - [Studio Timer](/items/studio_timer)
 - [Video Switcher](/items/video_switcher)
 - [Broadcast Transmitter](/items/transmitter)
-- [Cables, Connectors & Tools](/guides/cables-and-tools)

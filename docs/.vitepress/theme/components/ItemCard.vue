@@ -44,18 +44,10 @@ const tooltips = computed(() => {
       </div>
       <div class="bs-item-meta">
         <div class="bs-item-title">{{ primaryName }}</div>
-        <div class="bs-item-sub">
-          {{ secondaryName }} · <code>{{ item.fullId }}</code>
-        </div>
+        <div class="bs-item-sub">{{ secondaryName }}</div>
         <div class="bs-item-badges">
           <span class="bs-badge">
             {{ item.type === 'block' ? (isKo ? '블록' : 'Block') : (isKo ? '아이템' : 'Item') }}
-          </span>
-          <span v-if="item.hasMenu" class="bs-badge">
-            {{ isKo ? 'GUI 메뉴 있음' : 'Has GUI' }}
-          </span>
-          <span v-if="item.legacy" class="bs-badge bs-badge-warn">
-            {{ isKo ? '구버전 (자동 변환)' : 'Legacy (Auto-converts)' }}
           </span>
         </div>
       </div>

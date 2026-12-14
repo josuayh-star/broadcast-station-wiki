@@ -1,38 +1,36 @@
 # Video Production
 
-Broadcast Station lets you build a live multi-camera television studio with real-time 3D camera feeds, instant production switching, chroma key compositing, and in-camera tape recording.
+Build a multi-camera TV studio with live 3D camera feeds, instant production cuts, green/blue-screen compositing, and in-camera tape recording.
 
-## Core Studio Workflow
+## Studio Setup
 
-1. **Power your cameras**: Wire each [Studio Camera](/items/camera) to an AC power network providing **100V–350V** (`1,000 Ω` internal load; nominal 220V).
-2. **Route video & audio into the switcher**: Connect up to **8** video or program sources into a [Video Switcher](/items/video_switcher) (`INPUT 1`–`INPUT 8`), and optionally connect a [Sound Mixer](/items/sound_mixer) to the switcher's dedicated **`AUDIO IN`** port using [Standard Cable](/items/broadcast_cable).
-3. **Wire the program output (`PGM OUT`)**: Route the switcher's `PGM OUT` to a [Broadcast Transmitter](/items/transmitter), [Broadcast Computer](/items/computer), [Auto Ticker](/items/auto_ticker), [VCR Deck](/items/vcr), or inline studio indicators ([ON AIR Sign](/items/on_air_sign), [Studio Timer](/items/studio_timer)).
-4. **Cut live and manage CG**: Right-click the [Video Switcher](/items/video_switcher) to open the **Broadcast Video Switcher & CG Console**, use **Shift + Right-click** for quick next-input cuts, or pair a [Switcher Remote](/items/switcher_remote) for wireless cuts up to **64 blocks** away.
+1. **Power your cameras**: Supply **100–350V AC** (**220V** recommended) to each [Studio Camera](/items/camera).
+2. **Wire inputs to the switcher**: Connect up to **8** video sources ([Studio Camera](/items/camera), [Tape Deck](/items/mc_player), [VCR Deck](/items/vcr), or [Broadcast Receiver](/items/broadcast_receiver)) to a [Video Switcher](/items/video_switcher).
+3. **Add studio audio**: Wire a [Sound Mixer](/items/sound_mixer) into the switcher—it automatically uses the dedicated audio slot without taking one of the 8 video channels.
+4. **Wire the output**: Connect the switcher's output to a [Broadcast Transmitter](/items/transmitter), [Broadcast Computer](/items/computer), [Auto Ticker](/items/auto_ticker), or studio signage.
+5. **Cut live**: Open the [Video Switcher](/items/video_switcher) to switch channels and set on-screen CG, **Shift + Right-click** it to cycle inputs, or pair a [Switcher Remote](/items/switcher_remote) for wireless cuts up to **64 blocks** away.
 
-## Multi-Camera Framing & Viewfinder
+## Multi-Camera & Recording
 
-- Right-clicking a powered [Studio Camera](/items/camera) with an empty hand opens its **4:3 Viewfinder** (`480 × 360` live feed resolution).
-- Pan/tilt with the mouse (pitch clamped between **-80° and +80°**), zoom smoothly with the scroll wheel (FOV from **70°** down to **8.4°**, up to ~**8.3x**), press **`X`** to lock/unlock the camera angle, and press **`Shift`** to exit.
-- Insert a [Blank Tape](/items/blank_tape) (or existing tape) into a [Studio Camera](/items/camera) and press **`C`** inside the viewfinder to record camera footage directly to a [Recorded Tape](/items/recorded_tape).
-- On-camera **Tally Lights** automatically indicate status: **Red** when live on air, **Green** when powered and connected to a standby studio chain, and **Off/Dark Gray** when offline.
-
-> [!NOTE]
-> Live camera feeds render via **Vista** when installed, or via a standalone `480 × 360` OpenGL framebuffer fallback. If an **Iris/Oculus** shader pack is active without Vista, the standalone FBO camera pass is skipped.
+- **Viewfinder**: Right-click a powered [Studio Camera](/items/camera) to pan, tilt, and scroll-zoom (up to **~8.3x**). Press **`X`** to lock the angle and **`Shift`** to exit.
+- **Record to tape**: Insert a [Blank Tape](/items/blank_tape) (or [Recorded Tape](/items/recorded_tape)) into a camera and press **`C`** inside the viewfinder to record.
+- **Tally lights**: The top lamp glows **Red** when live on air, **Green** when powered in standby, and **Off** when unpowered or disconnected.
 
 ## Live Chroma Key Compositing
 
-Combine a live [Studio Camera](/items/camera) shot with a pre-recorded background feed from a [Tape Deck](/items/mc_player):
+1. Build a backdrop behind your subject with [Studio Chroma Key Screen](/items/chroma_key_screen) blocks. **Shift + Right-click** with an empty hand to flip up to **2,048** connected blocks between **Green** and **Blue**.
+2. Wire your foreground camera and a background [Tape Deck](/items/mc_player) into separate channels on the [Video Switcher](/items/video_switcher).
+3. In the switcher GUI, **Shift + Click** the [Tape Deck](/items/mc_player) channel to set it as the background, then **Shift + Click** the camera channel to turn Chroma Key on.
 
-1. Build a backdrop behind your subject using [Studio Chroma Key Screen](/items/chroma_key_screen) blocks. Use **Shift + Right-click** with an empty hand to toggle up to **2,048** connected blocks between **Green (`#0CA422`)** and **Blue (`#0A20A8`)**.
-2. Connect your foreground camera to one input on the [Video Switcher](/items/video_switcher) and your background [Tape Deck](/items/mc_player) to another input.
-3. In the switcher GUI, **Shift + Click** the [Tape Deck](/items/mc_player) channel button (or use the **`BG`** selector button) to assign the background channel, then **Shift + Click** the camera channel (or click the **Key** toggle button) to activate compositing.
-4. When active, the camera auto-scans rays (`2–24` blocks ahead) to detect whether the backdrop is green or blue and keys it cleanly over the background tape feed.
+## Tips
 
-## Related Pages
+- Camera angles stay locked against accidental **Shift + Right-click** rotation while **`X`** lock is active in the viewfinder.
+- Cutting to a [Tape Deck](/items/mc_player) channel (or setting it as a Chroma Key background) starts the deck automatically and pauses inactive decks.
+
+## Related
 
 - [Studio Camera](/items/camera)
 - [Video Switcher](/items/video_switcher)
 - [Switcher Remote](/items/switcher_remote)
 - [Studio Chroma Key Screen](/items/chroma_key_screen)
 - [Graphics, CG & Signage](/guides/graphics)
-- [Power & Electrical Specs](/getting-started/power)

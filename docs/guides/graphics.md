@@ -1,31 +1,32 @@
 # Graphics, CG & Signage
 
-Broadcast Station includes on-screen broadcast character generation (CG), automated emergency/weather/time tickers, an in-studio anchor teleprompter, and cable-driven studio status signage.
+Add live TV tickers, station branding, weather and time alerts, anchor teleprompters, and automated studio status signs to your broadcast setup.
 
-## On-Screen Broadcast Graphics (OSD & Tickers)
+## On-Screen TV Graphics (CG & Tickers)
 
-Broadcast graphics rendered onto [CRT TVs](/items/tv) support **dual-zone tickers** (Bottom and Top) alongside station branding, a clock, and a live badge:
+[CRT TVs](/items/tv) can display a station name, clock, **`LIVE`** badge, and **two simultaneous tickers** (Top and Bottom):
 
-- **Program CG ([Video Switcher](/items/video_switcher))**: Sets the **Station Name** (up to 16 chars in the input box, stored up to 32), **Time** (`World` / `Real` / `OFF`), **`LIVE`** watermark toggle, and a **Breaking News Ticker** with **Size** (`Small` / `Medium` / `Large`), **Position** (`Top` / `Bottom`), and **Style** (`Marquee` / `Static`).
-- **Master Control CG ([Auto Ticker](/items/auto_ticker))**: Requires **100V+** AC power (`1,000 Ω`). Can run inline in a signal chain or on an auxiliary input port of a [Video Switcher](/items/video_switcher) or [Broadcast Computer](/items/computer) without overriding the main video feed.
-  - **AUTO Mode**: Triggers **Weather Alerts** (Rain and Storm/Thunder) and up to **32** scheduled **Time Rules** with configurable start/end times (`HH:MM`) and repeat counts (`Continuous`, `1`, `2`, `3`, or `5` times).
-  - **MANUAL Mode**: Broadcasts an immediate emergency ticker when **Emergency ON** is active.
-  - **Priority & Slot Coexistence**: Defaults to **TOP** slot and **HIGH** priority so Master Control alerts coexist above the Video Switcher's bottom ticker or override colliding slots when set to `HIGH`.
-
-> [!TIP]
-> Broadcasting a ticker containing `"National Nightly News"` (case-insensitive) through a live [Broadcast Transmitter](/items/transmitter) unlocks the **"Good Evening, I'm Jeremy Donaldson."** advancement.
+1. **Switcher CG ([Video Switcher](/items/video_switcher))**: Sets your **Station Name**, **World/Real** clock, **`LIVE`** watermark, and a customizable **Breaking News** ticker (defaults to **Bottom**).
+2. **Automated CG ([Auto Ticker](/items/auto_ticker))**: Runs on **100–350V AC** and defaults to **Top** with **High** priority so its alerts stack cleanly above the switcher's bottom ticker.
+   - **Inline wiring**: Place it between your switcher/computer and your transmitter.
+   - **Auxiliary wiring**: Plug a standalone [Auto Ticker](/items/auto_ticker) into any unused channel on a [Video Switcher](/items/video_switcher) or [Broadcast Computer](/items/computer) to overlay its tickers without interrupting the active video feed.
+   - **Modes**: Use **AUTO** for automatic Rain/Storm weather alerts and up to **32** scheduled time rules, or **MANUAL** for instant emergency breaking news.
 
 ## Studio Floor Aids & Signage
 
-- **[News Anchor Teleprompter](/items/teleprompter)**: Powered by **100V–350V** AC (`1,200 Ω`), emits light level **5** when powered. Displays multi-line scripts (up to **16,384** characters) on a 45° beamsplitter glass hood that shoots transparently through to a camera placed behind it. Supports **AUTO** smooth scrolling (speed **1–10**), **MANUAL** line stepping (`PageUp` / `PageDown` keybinds within 8 blocks or while looking at it), **Small / Med / Large** text, horizontal **Mirror**, and **`.txt` file import** (UTF-8, UTF-16, or MS949).
-- **[ON AIR Sign](/items/on_air_sign)**: Passive wall-mounted sign (no AC power required) wired inline or on an indicator branch. Lights up (light level **14**) only when its circuit actually reaches an actively broadcasting transmitter, relay, or CATV modulator—granting **"Going in 5! 4! 3!..."** when lit.
-- **[Studio Timer](/items/studio_timer)**: Passive 2-block-wide wall-mounted LED clock and schedule countdown display (powered via broadcast cable from powered upstream/downstream studio gear). Emits light level **7** on standby and **14** when `ON AIR`. Right-click with an empty hand to toggle **World Time** vs **Real Time (`HH:MM:SS`)** on the upper line while the lower line tracks [Broadcast Computer](/items/computer) schedule countdowns (`-MM:SS` wait / `MM:SS` remaining, blinking at 4 Hz in the final **10 seconds**).
+- **[News Anchor Teleprompter](/items/teleprompter)**: Powered by **100–350V AC**. Displays scrolling scripts on an angled glass hood that stays invisible to a [Studio Camera](/items/camera) placed right behind it. Supports auto-scroll, manual line stepping (`PageUp` / `PageDown` nearby), text mirroring, and `.txt` script import.
+- **[ON AIR Sign](/items/on_air_sign)**: Passive wall sign wired into your studio cable line. Lights up brightly only when its signal path actually reaches an actively broadcasting transmitter, relay, or CATV modulator.
+- **[Studio Timer](/items/studio_timer)**: Passive 2-block-wide wall clock powered through your broadcast cables. Shows **World** or **Real** time on top and tracks [Broadcast Computer](/items/computer) schedule countdowns below, blinking rapidly in the final **10 seconds**.
 
-## Related Pages
+## Tips
+
+- Put your [Video Switcher](/items/video_switcher) ticker on **Bottom** and your [Auto Ticker](/items/auto_ticker) on **Top** so breaking news and weather alerts never overwrite each other.
+- Wire an [ON AIR Sign](/items/on_air_sign) inline before your transmitter to give talent a reliable live cue that turns off automatically if a switcher cuts away or a breaker trips.
+
+## Related
 
 - [Auto Ticker](/items/auto_ticker)
 - [News Anchor Teleprompter](/items/teleprompter)
 - [ON AIR Sign](/items/on_air_sign)
 - [Studio Timer](/items/studio_timer)
 - [Video Switcher](/items/video_switcher)
-- [Tapes & 24h Automation](/guides/tapes-and-automation)

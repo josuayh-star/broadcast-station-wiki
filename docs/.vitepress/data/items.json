@@ -50,11 +50,9 @@
     },
     "tooltip": {
       "en": [
-        "✔ Switcher: %1$s",
         "Unlinked"
       ],
       "ko": [
-        "✔ 스위처: %1$s",
         "미연동"
       ]
     },
@@ -353,12 +351,10 @@
     },
     "tooltip": {
       "en": [
-        "Hold in Main/Offhand while ON to listen personally.",
-        "FM %1$s | %2$s"
+        "Hold in Main/Offhand while ON to listen personally."
       ],
       "ko": [
-        "전원을 켠 상태로 손(양손 가능)에 들면 나만 청취합니다.",
-        "FM %1$s | %2$s"
+        "전원을 켠 상태로 손(양손 가능)에 들면 나만 청취합니다."
       ]
     },
     "icon": "/img/items/portable_radio.png",
@@ -401,25 +397,6 @@
     },
     "icon": "/img/items/cable_amplifier.png",
     "iconSource": "assets/broadcaststation/textures/block/cable_amplifier_front.png",
-    "hasRecipe": true
-  },
-  "catv_connector": {
-    "id": "catv_connector",
-    "fullId": "broadcaststation:catv_connector",
-    "type": "block",
-    "category": "catv",
-    "hasMenu": false,
-    "legacy": true,
-    "name": {
-      "en": "CATV Coax Connector",
-      "ko": "유선방송 전용 커넥터"
-    },
-    "tooltip": {
-      "en": [],
-      "ko": []
-    },
-    "icon": "/img/items/catv_connector.png",
-    "iconSource": "assets/broadcaststation/textures/block/catv_connector.png",
     "hasRecipe": true
   },
   "pa_speaker": {
@@ -702,13 +679,11 @@
     "tooltip": {
       "en": [
         "Right-click to open wireless Studio/Stage Lighting Console",
-        "Target: ALL Groups",
-        "Target: Group #%1$s"
+        "Target: ALL Groups"
       ],
       "ko": [
         "우클릭하여 무선 조명 콘솔 열기 (스튜디오·공연용)",
-        "대상: 전체 그룹",
-        "대상: %1$s번 그룹"
+        "대상: 전체 그룹"
       ]
     },
     "icon": "/img/items/lighting_remote.png",

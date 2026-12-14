@@ -1,6 +1,6 @@
 # 전체 아이템 및 블록 목록
 
-Broadcast Station은 총 46종의 정식 아이템·블록(및 구버전 자동 변환 블록 `catv_connector` 1종)을 추가합니다.
+Broadcast Station의 모든 아이템과 블록 46종을 분류별로 모아 볼 수 있습니다.
 
 ## 영상 제작
 <ItemGrid category="video" />

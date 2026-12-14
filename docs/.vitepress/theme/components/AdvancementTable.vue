@@ -40,8 +40,6 @@ function frameLabel(frame: string) {
         </td>
         <td>
           <strong>{{ isKo ? adv.title.ko : adv.title.en }}</strong>
-          <br />
-          <code>{{ adv.id }}</code>
         </td>
         <td>{{ isKo ? adv.description.ko : adv.description.en }}</td>
         <td>{{ frameLabel(adv.frame) }}</td>

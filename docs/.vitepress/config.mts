@@ -22,7 +22,7 @@ function buildItemSidebarGroups(localePrefix: string, lang: 'en' | 'ko') {
       text: cat[lang],
       collapsed: true,
       items: catItems.map((it) => ({
-        text: it.name[lang] + (it.legacy ? (lang === 'ko' ? ' (구버전)' : ' (Legacy)') : ''),
+        text: it.name[lang],
         link: `${localePrefix}/items/${it.id}`,
       })),
     }

@@ -2,41 +2,24 @@
 
 <ItemCard id="bodypack_mic" />
 
-## Overview & How to Use
+A wearable lapel microphone for your **Chest** slot that keeps both hands free for filming while transmitting your voice and nearby interviewees (`4.5` blocks) to a [Broadcast Receiver](/items/broadcast_receiver).
 
-The **Wearable Bodypack Wireless Mic** is a lapel/chest-worn wireless microphone that equips into the **Chest** armor slot, leaving both hands free to operate a [Handheld Wireless Camera](/items/wireless_camera) or interact with studio equipment. It also functions if held in your main hand or offhand.
+## Power
 
-- **Equip**: **Right-click** in the air to equip onto (or swap with) your **Chest** armor slot.
-- **Pair**: Hold the bodypack mic and **Right-click** (or `Shift + Right-click`) a [Broadcast Receiver](/items/broadcast_receiver) or [Broadcast Field Transmitter](/items/field_transmitter) / [Portable Broadcast Transmitter](/items/portable_transmitter) to bind it to an audio slot (`A1`–`A4`) or relay.
-- **Mute / Unmute**:
-  - While **worn in Chest slot**: press **`M`** (`Bodypack Mic Mute` keybind) at any time without holding the item.
-  - While **held in hand**: `Shift + Right-click` in the air.
+Battery (**~60 min** unmuted); recharges in **150 sec** inside a [Battery Charging Station](/items/battery_charger).
 
-## Battery & Power Specs
+## How to Use
 
-| Specification | Value |
-| --- | --- |
-| Power Source | Internal rechargeable battery (no AC wiring) |
-| Battery Capacity | `72,000` ticks (~**60 minutes** unmuted) |
-| Drain Rate | `20` ticks per second (`1` tick/tick) while worn in Chest slot (or held) and unmuted |
-| Recharge Station | [Battery Charging Station](/items/battery_charger) (`24x` rate → `3,000` ticks / **150 seconds** from `0%` to `100%`) |
-| Depleted Behavior | Automatically mutes at `0%` |
+- **Equip**: **Right-click** in the air to equip in your **Chest** slot (also works if held in hand).
+- **Pair**: Hold the mic and **Right-click** (or `Shift + Right-click`) a [Broadcast Receiver](/items/broadcast_receiver) or field/portable transmitter.
+- **Mute / Unmute**: Press **`M`** while worn (or `Shift + Right-click` in the air while held).
+- **HUD & Range**: Shows live/muted status and battery `%` in the top-right corner; reaches **`96m`** direct or **`72m`** to a relay (shortened by walls and bad weather).
 
-## HUD Indicator
+## Tips
 
-When worn in the **Chest** slot, a compact status badge appears in the top-right corner (`EarpieceHudOverlay`, positioned neatly below the earpiece panel if both are worn):
+- Automatically mutes when the battery reaches `0%`—watch the top-right battery indicator when it turns red.
 
-- Shows **`● BP MIC LIVE [M]`** (green) or **`● BP MIC MUTED [M]`** (gray) along with the remaining **battery percentage** (turns red at `≤ 15%`).
-- Border turns **red** when unmuted and paired to a receiver/relay, **green** when unmuted and unpaired, and **gray** when muted.
-
-## Technical Specs & Mechanics
-
-- **Voice Pickup**: Captures the wearer's voice (`0.95` gain) and nearby interviewees within **`4.5` blocks** (with distance attenuation and wall occlusion), plus ambient Minecraft world sounds up to `18.0` blocks (`6.5 × volume`).
-- **Wireless Range**: **`96` blocks** direct to [Broadcast Receiver](/items/broadcast_receiver), or **`72` blocks** to a [Broadcast Field Transmitter](/items/field_transmitter) (`180` blocks) / [Portable Broadcast Transmitter](/items/portable_transmitter) (`120` blocks).
-- **Advancement**: Speaking while unmuted and paired grants *Ghostly Voice*.
-
-## Related Pages
+## Related
 
 - [Field Reporting & Batteries](/guides/field-reporting)
-- [Handheld Wireless Microphone](/items/wireless_mic) · [Field Reporter Earpiece](/items/reporter_earpiece)
-- [Battery Charging Station](/items/battery_charger) · [Controls & HUD](/reference/controls)
+- [Handheld Wireless Microphone](/items/wireless_mic) · [Field Reporter Earpiece](/items/reporter_earpiece) · [Controls & HUD](/reference/controls)

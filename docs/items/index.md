@@ -1,6 +1,6 @@
 # All Items & Blocks
 
-Broadcast Station includes 46 player-obtainable blocks and items (plus 1 legacy auto-converting block, `catv_connector`), organized by system below.
+Browse all 46 items and blocks in Broadcast Station by category.
 
 ## Video Production
 <ItemGrid category="video" />

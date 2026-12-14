@@ -1,31 +1,27 @@
 # Installation & Requirements
 
-Broadcast Station is a NeoForge mod for **Minecraft 1.21.1** built around Create and Create: Electro Energetics.
-
 ## Required Mods
 
-| Mod | Version / Requirement | Purpose |
+| Mod | Requirement | Notes |
 | --- | --- | --- |
 | Minecraft | `1.21.1` | Base game |
 | NeoForge | `>= 21.1.247` | Mod loader |
-| **Create** | Required (`1.21.1`) | Mechanical/industrial progression & Ponder integration |
-| **Create: Electro Energetics** | Required (`1.21.1`) | AC electrical power simulation (80V–35,000V) |
+| **Create** | Required | Crafting & in-game Ponder tutorials |
+| **Create: Electro Energetics** | Required | Supplies AC power to studio and broadcast gear |
 
 ## Optional Integrations
 
-- **Simple Voice Chat**: When installed, Broadcast Station registers a Voice Chat plugin (`BroadcastVoicechatPlugin`) so players speaking into Desk Mics, Ceiling Mics, Wireless Mics, and Bodypack Mics are transmitted live to TVs, FM Radios, PA Speakers, and Field Reporter Earpieces. Without Simple Voice Chat, video, tapes, MP3/MP4 media, ambient block/step sound relay, and studio sound effects still function.
-- **Vista** (and **Moonlight Lib**): When installed, live studio and wireless camera feeds render through `VistaCameraBridge` at **640×480 (480p)** with Sodium/Iris support.
-- **Ponder**: Broadcast Station includes 8 Ponder storyboards accessible in-game via the Ponder index.
+- **Simple Voice Chat**: Lets players speak live into microphones and be heard over TVs, FM Radios, PA Speakers, and Earpieces. Without it, videos, tapes, music files, world sound pickup, and sound effects still work.
+- **Vista** (with Moonlight Lib): Renders smooth 480p live camera feeds alongside shader packs (Sodium/Iris).
+- **Ponder** (included with Create): Adds interactive in-game tutorials for studio wiring, TVs, radio, CATV, PA, and automation.
 
-## Custom Media Folder (`broadcast_media`)
+## Adding Your Own Videos & Music (`broadcast_media`)
 
-To play your own videos or music on [Recorded Tapes](/items/recorded_tape) using the [Tape Workbench](/items/tape_workbench):
-
-1. Launch Minecraft once with the mod installed; it creates a `broadcast_media/` directory inside your Minecraft instance folder.
-2. Place `.mp4` or `.mp3` files into `broadcast_media/`.
-3. Open the [Tape Workbench](/items/tape_workbench) GUI to burn a media file onto a [Blank Tape](/items/blank_tape).
+1. Launch Minecraft once with Broadcast Station installed. It creates a `broadcast_media/` folder in your game directory.
+2. Drop `.mp4`, `.mp3`, `.wav`, `.ogg`, `.gif`, `.png`, or `.jpg` files into `broadcast_media/`.
+3. Open a [Tape Workbench](/items/tape_workbench) to burn any file onto a [Blank Tape](/items/blank_tape).
 
 ## Next Steps
 
-- [Your First Broadcast](/getting-started/first-broadcast) — Build a working camera-to-TV broadcast chain.
-- [Power & Electrical Specs](/getting-started/power) — Understand voltage ranges, standby loads, and overvoltage safety.
+- [Your First Broadcast](/getting-started/first-broadcast)
+- [Power & Voltage Guide](/getting-started/power)

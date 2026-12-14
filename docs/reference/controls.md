@@ -1,39 +1,30 @@
-# Controls, Keybinds & HUD Overlays
+# Controls & Keybinds
 
-## Registered Keybinds
+## Keybinds
 
-All keybinds can be customized in Minecraft's **Options → Controls → Key Binds** under the **Broadcast Station** category (`key.categories.broadcaststation`):
+Change these in **Options → Controls → Key Binds** under **Broadcast Station**:
 
-| Keybind | Default Key | Target Gear | Action |
-| --- | --- | --- | --- |
-| Earpiece Channel | `K` | [Field Reporter Earpiece](/items/reporter_earpiece) (worn in Head slot) | Cycle receiving TV channel |
-| Earpiece Mute | `J` | [Field Reporter Earpiece](/items/reporter_earpiece) (worn in Head slot) | Toggle earpiece audio mute |
-| Bodypack Mic Mute | `M` | [Wearable Bodypack Wireless Mic](/items/bodypack_mic) (worn in Chest slot) | Toggle live chest mic mute |
-| Teleprompter Step Up | `Page Up` | Aimed-at or nearest powered [News Anchor Teleprompter](/items/teleprompter) (within 8 blocks horizontally / ±3 vertically / 10 blocks total) | Scroll script one line up |
-| Teleprompter Step Down | `Page Down` | Aimed-at or nearest powered [News Anchor Teleprompter](/items/teleprompter) (within 8 blocks horizontally / ±3 vertically / 10 blocks total) | Scroll script one line down |
+| Keybind | Default | What It Does |
+| --- | --- | --- |
+| Earpiece Channel | `K` | Cycle TV channel on worn [Field Reporter Earpiece](/items/reporter_earpiece) (`Shift + K` reverses) |
+| Earpiece Mute | `J` | Mute or unmute worn [Field Reporter Earpiece](/items/reporter_earpiece) |
+| Bodypack Mic Mute | `M` | Mute or unmute worn [Wearable Bodypack Wireless Mic](/items/bodypack_mic) |
+| Teleprompter Step Up | `Page Up` | Scroll nearest powered [News Anchor Teleprompter](/items/teleprompter) up one line (within ~10 blocks) |
+| Teleprompter Step Down | `Page Down` | Scroll nearest powered [News Anchor Teleprompter](/items/teleprompter) down one line (within ~10 blocks) |
 
-## Camera Viewfinder Controls
+## Camera Viewfinder
 
-When viewing through a [Studio Camera](/items/camera) or [Handheld Wireless Camera](/items/wireless_camera) viewfinder:
+While looking through a [Studio Camera](/items/camera) or [Handheld Wireless Camera](/items/wireless_camera):
 
 | Input | Action |
 | --- | --- |
-| **Mouse Move** | Pan & tilt camera (`±80°` pitch clamp on mounted studio cameras) |
-| **Mouse Scroll** | Zoom in / out (`0.12x`–`1.0x` FOV modifier) |
-| **`X`** | Toggle camera angle lock (locks/unlocks pan & tilt) |
-| **`C`** | Start / stop recording to inserted [Blank Tape](/items/blank_tape) *(Studio Camera only)* |
+| **Mouse** | Aim camera (up/down up to `±80°` on studio cameras) |
+| **Scroll Wheel** | Zoom in / out |
+| **`X`** | Lock or unlock camera angle |
+| **`C`** | Start / stop recording onto loaded tape *(Studio Camera only)* |
 | **`Shift`** | Exit viewfinder |
 
-## Switcher Remote Controls
+## Switcher Remote
 
-While holding a paired [Switcher Remote](/items/switcher_remote) in your main hand or offhand:
-
-- **Keys `1`–`8`** (number row or numpad): Switch PGM (or PVW/cut depending on `Shift` modifier) to input channel 1–8 without changing your selected hotbar slot.
-- **HUD**: Displays a bottom-center overlay above the hotbar showing **LIVE ON AIR / STANDBY**, active channel name, and channels `1`–`8`.
-
-## HUD Overlays
-
-1. **Viewfinder Overlay** (`ViewfinderOverlay`): Renders a 4:3 broadcast CRT mask with scanlines, corner framing brackets (red while recording), and tally indicator when holding a Handheld Wireless Camera.
-2. **Earpiece & Bodypack HUD** (`EarpieceHudOverlay`): Top-right IFB status card showing `IFB CH XX`, signal bars, station name, `● LIVE` / audio indicator, and live ticker cue text while wearing the earpiece/bodypack.
-3. **RF Field Meter HUD** (`RfMeterHudOverlay`): Right-side spectrum analyzer showing VHF TV CH 1–13 signal bars, active band (`TV`, `FM`, or `TV+FM`), battery percentage, top 4 detected stations, and directional arrow (`↑ ↗ → ...`) to the target transmitter.
-4. **Cable Terminal Overlay** (`CableTerminalOverlay`): Highlights valid input/output cable terminals when holding cables or the [Cable Cutter](/items/cable_cutter).
+While holding a paired [Switcher Remote](/items/switcher_remote):
+- Press **`1`–`8`** to cut live directly to that input channel without switching your hotbar slot (hold `Shift` for preview/swap).

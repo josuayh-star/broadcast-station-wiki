@@ -1,31 +1,27 @@
 # 설치 및 요구 사항
 
-Broadcast Station은 **Minecraft 1.21.1 NeoForge**용 모드이며 Create 및 Create: Electro Energetics를 기반으로 동작합니다.
+## 필수 모드
 
-## 필수 선행 모드
-
-| 항목 | 버전 / 조건 | 역할 |
+| 항목 | 조건 | 설명 |
 | --- | --- | --- |
 | Minecraft | `1.21.1` | 기반 게임 |
 | NeoForge | `>= 21.1.247` | 모드 로더 |
-| **Create** | 필수 (`1.21.1`) | 제작 기반 및 Ponder 튜토리얼 연동 |
-| **Create: Electro Energetics** | 필수 (`1.21.1`) | AC 전력망 시뮬레이션 (80V~35,000V) |
+| **Create** | 필수 | 조합 및 인게임 Ponder 튜토리얼 |
+| **Create: Electro Energetics** | 필수 | 방송국 장비 AC 전력 공급 |
 
-## 선택적 연동 모드
+## 선택 연동 모드
 
-- **Simple Voice Chat**: 설치되어 있으면 `BroadcastVoicechatPlugin`을 통해 [탁상형 마이크](/ko/items/desk_mic), [천장형 마이크](/ko/items/ceiling_mic), [휴대용 무선 마이크](/ko/items/wireless_mic), [착용형 바디팩 무선 마이크](/ko/items/bodypack_mic)에 입력된 플레이어 목소리가 TV, FM 라디오, 실내방송 스피커, 현장 기자용 이어폰으로 실시간 송출됩니다. 미설치 상태에서도 영상 송출, 테이프 녹화/재생, MP3/MP4 파일 재생, 주변 효과음 및 사운드 패드는 정상 작동합니다.
-- **Vista** (및 **Moonlight Lib**): 설치 시 `VistaCameraBridge`를 통해 Sodium/Iris 환경에서도 **640×480(480p)** 라이브 카메라 화면이 렌더링됩니다.
-- **Ponder**: 인게임에서 8가지 방송국 시스템 튜토리얼을 바로 확인할 수 있습니다.
+- **Simple Voice Chat**: 설치하면 플레이어가 마이크에 대고 말할 때 TV, FM 라디오, 실내방송 스피커, 기자용 이어폰으로 실시간 음성이 송출됩니다. 없어도 영상 방송, 테이프 녹화/재생, 음악 파일, 주변 환경음 중계, 효과음 패드는 정상 작동합니다.
+- **Vista** (및 Moonlight Lib): 셰이더(Sodium/Iris) 사용 시에도 480p 실시간 카메라 화면을 매끄럽게 표시합니다.
+- **Ponder** (Create 내장): 스튜디오 배선, TV/라디오 수신, CATV, PA, 자동 편성 인게임 가이드를 제공합니다.
 
-## 커스텀 미디어 폴더 (`broadcast_media`)
+## 내 영상·음악 파일 넣기 (`broadcast_media`)
 
-[테이프 작업대](/ko/items/tape_workbench)에서 나만의 영상이나 음악을 [녹화 테이프](/ko/items/recorded_tape)로 제작하려면:
-
-1. 모드를 적용한 상태로 마인크래프트를 한 번 실행하면 인스턴스 폴더 안에 `broadcast_media/` 폴더가 생성됩니다.
-2. `.mp4` 또는 `.mp3` 파일을 `broadcast_media/` 폴더에 넣습니다.
-3. [테이프 작업대](/ko/items/tape_workbench) GUI를 열어 [공테이프](/ko/items/blank_tape)에 미디어 파일을 구워 넣습니다.
+1. 모드를 넣고 마인크래프트를 한 번 실행하면 게임 폴더 안에 `broadcast_media/` 폴더가 자동 생성됩니다.
+2. `.mp4`, `.mp3`, `.wav`, `.ogg`, `.gif`, `.png`, `.jpg` 파일을 `broadcast_media/` 폴더에 넣습니다.
+3. [테이프 작업대](/ko/items/tape_workbench)에서 [공테이프](/ko/items/blank_tape)에 원하는 파일을 구워 넣으세요.
 
 ## 다음 문서
 
-- [첫 방송 송출하기](/ko/getting-started/first-broadcast) — 카메라부터 TV 수신까지 첫 방송망 구축하기
-- [전력 및 전기 규격](/ko/getting-started/power) — 장비별 전압 범위, 대기 전력 및 과전압 안전 수칙
+- [첫 방송 송출하기](/ko/getting-started/first-broadcast)
+- [전력 및 전압 가이드](/ko/getting-started/power)

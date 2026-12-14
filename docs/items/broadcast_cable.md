@@ -2,33 +2,24 @@
 
 <ItemCard id="broadcast_cable" />
 
-## Overview & How to Use
+The standard signal wire used to connect studio equipment, antennas, CATV networks, and indoor PA speakers. (Power wiring uses Create: Electro Energetics wires.)
 
-**Standard Cable** is the universal point-to-point signal wire used to connect Broadcast Station studio equipment, antennas, CATV networks, and indoor PA speakers. (Power wiring uses *Create: Electro Energetics* wires instead.)
+## Power
 
-- **Wire Two Devices**:
-  1. Aim at a device's terminal (highlighted in **Cyan/Blue** for `INPUT` or **Orange/Gold** for `OUTPUT`) and **Right-click** to select the first endpoint (`[Pending: ...]`).
-  2. **Right-click** the second device to complete the link. Consumes `1` cable item in Survival mode.
-- **Cancel Pending Selection**: **Right-click** the air, any non-terminal block, or the same starting block again.
-- **Quick Disconnect**: `Shift + Right-click` a wired block while holding a cable to disconnect and retrieve an active cable.
+None.
 
-## Technical Specs & Mechanics
+## How to Use
 
-| Specification | Value |
-| --- | --- |
-| Appearance | Thin charcoal cable (`radius 0.022`) |
-| Render Distance | `48` blocks from cable midpoint |
-| Studio Signal Links | `100%` quality (no distance attenuation) |
-| CATV Distance Multiplier | `1.0x` physical distance |
-| CATV Clean Range (`≥ 91%`) | Up to **`~64` blocks** (`100%` up to `28` blocks) |
-| CATV Max Unamplified Range | `~125` blocks (attenuates down to `4%` floor) |
+- **Connect**: Hold the cable and **Right-click** a terminal (**Cyan/Blue** = Input, **Orange/Gold** = Output), then **Right-click** the destination block (uses `1` cable in Survival).
+- **Cancel**: **Right-click** the air or the same starting block to clear a pending link.
+- **Disconnect**: `Shift + Right-click` a wired block with a cable in hand to detach and retrieve one cable.
+- **Reach**: Studio links have full quality with no distance loss; CATV lines reach **`~64m`** cleanly (up to `~125m` unamplified) and render up to `48` blocks away.
 
-- **Polarity & Loop Protection**: Rejects `OUTPUT → OUTPUT`, `INPUT → INPUT`, duplicate links, and studio feedback loops (`Signal loop detected`).
-- **Device Compatibility**: Enforces valid signal chains (e.g., mics must route through a [Sound Mixer](/items/sound_mixer) before a [Video Switcher](/items/video_switcher); [Broadcast Relay](/items/relay_station) only accepts [TV Antenna](/items/tv_antenna) inputs).
-- **Clean Drops**: Cutting a cable or breaking a connected block returns the exact `Standard Cable` item.
+## Tips
 
-## Related Pages
+- Use [Coaxial Cable](/items/coaxial_cable) instead for long outdoor CATV runs—it doubles CATV reach.
+
+## Related
 
 - [Cables, Connectors & Tools](/guides/cables-and-tools)
-- [Coaxial Cable](/items/coaxial_cable) · [Cable Cutter](/items/cable_cutter)
-- [Cable Connector](/items/cable_connector) · [2-Channel Cable Connector](/items/multi_connector_2) · [4-Channel Cable Connector](/items/multi_connector_4)
+- [Coaxial Cable](/items/coaxial_cable) · [Cable Cutter](/items/cable_cutter) · [Cable Connector](/items/cable_connector)

@@ -39,9 +39,6 @@ function itemHref(id: string) {
         <div class="bs-grid-card-name">
           {{ isKo ? it.name.ko : it.name.en }}
         </div>
-        <div class="bs-grid-card-sub">
-          <code>{{ it.id }}</code>
-        </div>
       </div>
     </a>
   </div>

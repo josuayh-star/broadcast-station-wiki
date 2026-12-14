@@ -1,5 +1,5 @@
 # Advancements
 
-Broadcast Station adds **41 advancements** spanning studio construction, RF broadcasting, automation, tape burning, and mishaps.
+Broadcast Station adds **41 advancements** covering studio building, broadcasting, automation, and studio mishaps.
 
 <AdvancementTable />

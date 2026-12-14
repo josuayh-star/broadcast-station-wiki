@@ -2,44 +2,25 @@
 
 <ItemCard id="portable_transmitter" />
 
-## Overview / How to Use
+A battery-powered ENG relay (`120 m` range) that works either **placed in the world** or **carried in your inventory or offhand** to forward nearby wireless gear back to your studio.
 
-The **Portable Broadcast Transmitter** is a battery-powered ENG relay unit (`120 m` range) that works both **placed in the world** and **carried in your inventory or offhand**.
+## Power
 
-* **Placed Mode**:
-  1. Right-click a placed [Broadcast Receiver](/items/broadcast_receiver) while holding the Portable Broadcast Transmitter to pair them, or bind via GUI after placing.
-  2. Place on the ground (`360°` omnidirectional) or on a wall (directional beam). No electrical power wires are needed.
-  3. Wire a [Studio Camera](/items/camera) directly via [Standard Cable](/items/broadcast_cable), or use it to relay nearby wireless cameras and microphones within **`72 m`**.
-  4. When broken, the dropped item preserves its remaining battery charge.
-* **Carried Relay Mode**:
-  * Keeping a paired, charged Portable Broadcast Transmitter in your **inventory or offhand** automatically acts as a mobile relay for wireless cameras/mics within **`72 m`** of you, forwarding their signals to the paired [Broadcast Receiver](/items/broadcast_receiver) up to **`120 m`** away.
+Built-in **`30 min`** rechargeable battery (no power wires; recharges in about **`75 sec`** inside a [Battery Charging Station](/items/battery_charger)).
 
-## Power & Electrical Specs
+## How to Use
 
-* **Power Source**: Built-in rechargeable battery only (**no electrical terminals**).
-* **Battery Capacity**: **`36,000` ticks** (`30` minutes at `20` TPS) (`BatteryHelper.PORTABLE_TX_MAX`).
-* **Battery Drain**: When placed and bound to a receiver, consumes `1` battery tick per game tick (`30` minutes continuous operation).
-* **Recharging**: Insert the item into a [Battery Charging Station](/items/battery_charger) (`80 V+` AC, charges at `24` ticks/tick—about `75` seconds from empty to full).
+* **Pair**: `Right-click` a placed [Broadcast Receiver](/items/broadcast_receiver) while holding the transmitter, or place it and bind via its GUI (`Right-click` empty hand).
+* **Carry Mode**: Keep the charged, paired transmitter in your inventory or offhand to relay wireless cameras and microphones within **`72 m`** of you to the receiver up to **`120 m`** away.
+* **Placed Mode**: Place on the ground (`360°`) or wall (directional beam) to relay wireless gear within **`72 m`** or a cabled [Studio Camera](/items/camera); breaking the block preserves remaining battery.
 
-## GUI Controls
+## Tips
 
-When placed, right-clicking opens the same configuration console (`FieldTransmitterScreen`) as the [Broadcast Field Transmitter](/items/field_transmitter):
+* Carry a spare in a [Battery Charging Station](/items/battery_charger) for long field shoots, and stay out from behind thick stone or metal walls.
 
-* **Name Box & Save**: Custom label (up to `32` characters).
-* **Unbind**: Unlinks the bound [Broadcast Receiver](/items/broadcast_receiver).
-* **Battery Indicator**: Shows `Battery` in the header instead of AC voltage, plus `LIVE` when on air.
-* **Receivers List** (`4` rows per page): Shows all receivers with `distance / 120m` status and **Bind / Unbind** buttons.
-
-## Technical Specs / Mechanics
-
-* **Max Range**: **`120 m`** (`PORTABLE_MAX_RANGE`) to the bound [Broadcast Receiver](/items/broadcast_receiver); **`72 m`** pickup radius (`RELAY_PICKUP_RANGE`) for wireless cameras and microphones.
-* **Terrain & Weather Attenuation**: Identical to the [Broadcast Field Transmitter](/items/field_transmitter) (`5.5 m` per occluding block, `-3.5%` per block, `-12%` in rain, `-16%` in thunder).
-* **Stack Size**: `1` (non-stackable).
-
-## Related Pages
+## Related
 
 * [Wireless RF & Transmitters](/guides/wireless-rf)
 * [Field Reporting & Batteries](/guides/field-reporting)
 * [Broadcast Field Transmitter](/items/field_transmitter)
 * [Broadcast Receiver](/items/broadcast_receiver)
-* [Battery Charging Station](/items/battery_charger)
