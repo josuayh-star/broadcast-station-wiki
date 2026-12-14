@@ -1,0 +1,71 @@
+{
+  "keybinds": [
+    {
+      "key": "key.broadcaststation.earpiece_channel",
+      "en": "Earpiece Channel",
+      "ko": "이어폰 TV 채널 변경"
+    },
+    {
+      "key": "key.broadcaststation.earpiece_mute",
+      "en": "Earpiece Mute",
+      "ko": "이어폰 음소거 전환"
+    },
+    {
+      "key": "key.broadcaststation.bodypack_mute",
+      "en": "Bodypack Mic Mute",
+      "ko": "바디팩 마이크 음소거 토글"
+    },
+    {
+      "key": "key.broadcaststation.prompter_up",
+      "en": "Teleprompter Step Up",
+      "ko": "프롬프터 위로 한 줄"
+    },
+    {
+      "key": "key.broadcaststation.prompter_down",
+      "en": "Teleprompter Step Down",
+      "ko": "프롬프터 아래로 한 줄"
+    }
+  ],
+  "sfx": [
+    {
+      "id": "sfx_applause",
+      "en": "Studio applause",
+      "ko": "스튜디오 박수갈채"
+    },
+    {
+      "id": "sfx_aww",
+      "en": "Audience disappointed sigh",
+      "ko": "관객 아쉬움 탄식"
+    },
+    {
+      "id": "sfx_boo",
+      "en": "Crowd booing",
+      "ko": "관객 야유 소리"
+    },
+    {
+      "id": "sfx_ding_correct",
+      "en": "Correct answer chime",
+      "ko": "정답 딩동댕 차임"
+    },
+    {
+      "id": "sfx_buzzer_wrong",
+      "en": "Wrong answer buzzer",
+      "ko": "오답 땡 부저"
+    },
+    {
+      "id": "sfx_drumroll",
+      "en": "Drumroll fanfare",
+      "ko": "드럼롤 팡파레"
+    },
+    {
+      "id": "sfx_laugh",
+      "en": "Audience laughter",
+      "ko": "관객 웃음소리"
+    },
+    {
+      "id": "sfx_censor_beep",
+      "en": "Censor beep",
+      "ko": "방송 검열 삐 소리"
+    }
+  ]
+}

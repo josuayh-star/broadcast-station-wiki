@@ -1,0 +1,2128 @@
+{
+  "auto_ticker": [
+    {
+      "file": "auto_ticker",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:auto_ticker",
+        "count": 1,
+        "en": "Auto Ticker",
+        "ko": "자동 자막기",
+        "isTag": false,
+        "icon": "/img/items/auto_ticker.png"
+      },
+      "pattern": [
+        "III",
+        "RCR",
+        "IGI"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:comparator",
+          "en": "Redstone Comparator",
+          "ko": "레드스톤 비교기",
+          "isTag": false,
+          "icon": null
+        },
+        "G": {
+          "id": "minecraft:glass_pane",
+          "en": "Glass Pane",
+          "ko": "유리판",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "battery_charger": [
+    {
+      "file": "battery_charger",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:battery_charger",
+        "count": 1,
+        "en": "Battery Charging Station",
+        "ko": "배터리 충전 스테이션",
+        "isTag": false,
+        "icon": "/img/items/battery_charger.png"
+      },
+      "pattern": [
+        "ICI",
+        "RGR",
+        "III"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "G": {
+          "id": "minecraft:gold_ingot",
+          "en": "Gold Ingot",
+          "ko": "금 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "blank_tape": [
+    {
+      "file": "blank_tape",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:blank_tape",
+        "count": 2,
+        "en": "Blank Tape",
+        "ko": "공테이프",
+        "isTag": false,
+        "icon": "/img/items/blank_tape.png"
+      },
+      "pattern": [
+        "III",
+        "RCR",
+        "III"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_nugget",
+          "en": "Iron Nugget",
+          "ko": "철 조각",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:coal",
+          "en": "Coal",
+          "ko": "석탄",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "bodypack_mic": [
+    {
+      "file": "bodypack_mic",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:bodypack_mic",
+        "count": 1,
+        "en": "Wearable Bodypack Wireless Mic",
+        "ko": "착용형 바디팩 무선 마이크",
+        "isTag": false,
+        "icon": "/img/items/bodypack_mic.png"
+      },
+      "pattern": [
+        " W ",
+        "RCR",
+        " I "
+      ],
+      "key": {
+        "W": {
+          "id": "minecraft:black_wool",
+          "en": "Black Wool",
+          "ko": "검은색 양털",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "broadcast_cable": [
+    {
+      "file": "broadcast_cable",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:broadcast_cable",
+        "count": 8,
+        "en": "Standard Cable",
+        "ko": "일반 케이블",
+        "isTag": false,
+        "icon": "/img/items/broadcast_cable.png"
+      },
+      "pattern": [
+        " C ",
+        "CRC",
+        " C "
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "broadcast_receiver": [
+    {
+      "file": "broadcast_receiver",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:broadcast_receiver",
+        "count": 1,
+        "en": "Broadcast Receiver",
+        "ko": "방송용 수신기",
+        "isTag": false,
+        "icon": "/img/items/broadcast_receiver.png"
+      },
+      "pattern": [
+        " L ",
+        "IRI",
+        "CCC"
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "L": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:repeater",
+          "en": "Redstone Repeater",
+          "ko": "레드스톤 중계기",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "cable_amplifier": [
+    {
+      "file": "cable_amplifier",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:cable_amplifier",
+        "count": 1,
+        "en": "CATV Signal Amplifier",
+        "ko": "유선방송 신호 증폭기",
+        "isTag": false,
+        "icon": "/img/items/cable_amplifier.png"
+      },
+      "pattern": [
+        "IRI",
+        "CMC",
+        "III"
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:repeater",
+          "en": "Redstone Repeater",
+          "ko": "레드스톤 중계기",
+          "isTag": false,
+          "icon": null
+        },
+        "M": {
+          "id": "minecraft:comparator",
+          "en": "Redstone Comparator",
+          "ko": "레드스톤 비교기",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "cable_broadcaster": [
+    {
+      "file": "cable_broadcaster",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:cable_broadcaster",
+        "count": 1,
+        "en": "Cable TV Modulator",
+        "ko": "유선 방송기 (CATV 변조기)",
+        "isTag": false,
+        "icon": "/img/items/cable_broadcaster.png"
+      },
+      "pattern": [
+        "ICI",
+        "RBR",
+        "III"
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:comparator",
+          "en": "Redstone Comparator",
+          "ko": "레드스톤 비교기",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "B": {
+          "id": "minecraft:copper_block",
+          "en": "Block of Copper",
+          "ko": "구리 블록",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "cable_connector": [
+    {
+      "file": "cable_connector",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:cable_connector",
+        "count": 4,
+        "en": "Cable Connector",
+        "ko": "케이블 커넥터",
+        "isTag": false,
+        "icon": "/img/items/cable_connector.png"
+      },
+      "pattern": [
+        " I ",
+        " C ",
+        " I "
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "cable_cutter": [
+    {
+      "file": "cable_cutter_alt",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:cable_cutter",
+        "count": 1,
+        "en": "Cable Cutter",
+        "ko": "케이블 가위",
+        "isTag": false,
+        "icon": "/img/items/cable_cutter.png"
+      },
+      "pattern": [
+        " I",
+        "R "
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    },
+    {
+      "file": "cable_cutter",
+      "type": "minecraft:crafting_shapeless",
+      "result": {
+        "id": "broadcaststation:cable_cutter",
+        "count": 1,
+        "en": "Cable Cutter",
+        "ko": "케이블 가위",
+        "isTag": false,
+        "icon": "/img/items/cable_cutter.png"
+      },
+      "ingredients": [
+        {
+          "id": "minecraft:shears",
+          "en": "Shears",
+          "ko": "가위",
+          "isTag": false,
+          "icon": null
+        },
+        {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      ]
+    }
+  ],
+  "camera": [
+    {
+      "file": "camera",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:camera",
+        "count": 1,
+        "en": "Studio Camera",
+        "ko": "방송 카메라",
+        "isTag": false,
+        "icon": "/img/items/camera.png"
+      },
+      "pattern": [
+        "IGI",
+        "ITI",
+        " S "
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "G": {
+          "id": "minecraft:glass_pane",
+          "en": "Glass Pane",
+          "ko": "유리판",
+          "isTag": false,
+          "icon": null
+        },
+        "T": {
+          "id": "minecraft:redstone_torch",
+          "en": "Redstone Torch",
+          "ko": "레드스톤 횃불",
+          "isTag": false,
+          "icon": null
+        },
+        "S": {
+          "id": "minecraft:smooth_stone",
+          "en": "Smooth Stone",
+          "ko": "매끄러운 돌",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "catv_connector": [
+    {
+      "file": "catv_connector",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:catv_connector",
+        "count": 4,
+        "en": "CATV Coax Connector",
+        "ko": "유선방송 전용 커넥터",
+        "isTag": false,
+        "icon": "/img/items/catv_connector.png"
+      },
+      "pattern": [
+        " C ",
+        " R ",
+        " I "
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "ceiling_mic": [
+    {
+      "file": "ceiling_mic",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:ceiling_mic",
+        "count": 1,
+        "en": "Ceiling Microphone",
+        "ko": "천장형 마이크",
+        "isTag": false,
+        "icon": "/img/items/ceiling_mic.png"
+      },
+      "pattern": [
+        " C ",
+        " I ",
+        " W "
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:chain",
+          "en": "Chain",
+          "ko": "사슬",
+          "isTag": false,
+          "icon": null
+        },
+        "W": {
+          "id": "minecraft:black_wool",
+          "en": "Black Wool",
+          "ko": "검은색 양털",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "chroma_key_screen": [
+    {
+      "file": "chroma_key_screen",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:chroma_key_screen",
+        "count": 8,
+        "en": "Studio Chroma Key Screen",
+        "ko": "스튜디오 크로마키 스크린",
+        "isTag": false,
+        "icon": "/img/items/chroma_key_screen.png"
+      },
+      "pattern": [
+        "LGL",
+        "GWG",
+        "LGL"
+      ],
+      "key": {
+        "L": {
+          "id": "minecraft:lime_wool",
+          "en": "Lime Wool",
+          "ko": "연두색 양털",
+          "isTag": false,
+          "icon": null
+        },
+        "G": {
+          "id": "minecraft:lime_dye",
+          "en": "Lime Dye",
+          "ko": "연두색 염료",
+          "isTag": false,
+          "icon": null
+        },
+        "W": {
+          "id": "minecraft:glowstone_dust",
+          "en": "Glowstone Dust",
+          "ko": "발광석 가루",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "coaxial_cable": [
+    {
+      "file": "coaxial_cable",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:coaxial_cable",
+        "count": 4,
+        "en": "Coaxial Cable",
+        "ko": "동축 케이블",
+        "isTag": false,
+        "icon": "/img/items/coaxial_cable.png"
+      },
+      "pattern": [
+        "IWI",
+        "WCW",
+        "IWI"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "W": {
+          "id": "broadcaststation:broadcast_cable",
+          "en": "Standard Cable",
+          "ko": "일반 케이블",
+          "isTag": false,
+          "icon": "/img/items/broadcast_cable.png"
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "computer": [
+    {
+      "file": "computer",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:computer",
+        "count": 1,
+        "en": "Broadcast Computer",
+        "ko": "방송 컴퓨터",
+        "isTag": false,
+        "icon": "/img/items/computer.png"
+      },
+      "pattern": [
+        "III",
+        "GCG",
+        "RCR"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "G": {
+          "id": "minecraft:glass_pane",
+          "en": "Glass Pane",
+          "ko": "유리판",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:comparator",
+          "en": "Redstone Comparator",
+          "ko": "레드스톤 비교기",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:repeater",
+          "en": "Redstone Repeater",
+          "ko": "레드스톤 중계기",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "desk_mic": [
+    {
+      "file": "desk_mic",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:desk_mic",
+        "count": 1,
+        "en": "Desk Microphone",
+        "ko": "탁상형 마이크",
+        "isTag": false,
+        "icon": "/img/items/desk_mic.png"
+      },
+      "pattern": [
+        " W ",
+        " I ",
+        "IRI"
+      ],
+      "key": {
+        "W": {
+          "id": "minecraft:black_wool",
+          "en": "Black Wool",
+          "ko": "검은색 양털",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "field_transmitter": [
+    {
+      "file": "field_transmitter",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:field_transmitter",
+        "count": 1,
+        "en": "Broadcast Field Transmitter",
+        "ko": "방송용 현장 송신기",
+        "isTag": false,
+        "icon": "/img/items/field_transmitter.png"
+      },
+      "pattern": [
+        " L ",
+        "IRI",
+        "CBC"
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "L": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone_block",
+          "en": "Block of Redstone",
+          "ko": "레드스톤 블록",
+          "isTag": false,
+          "icon": null
+        },
+        "B": {
+          "id": "minecraft:copper_block",
+          "en": "Block of Copper",
+          "ko": "구리 블록",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "lighting_controller": [
+    {
+      "file": "lighting_controller",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:lighting_controller",
+        "count": 1,
+        "en": "Lighting Control Console",
+        "ko": "벽걸이 조명 조정 콘솔",
+        "isTag": false,
+        "icon": "/img/items/lighting_controller.png"
+      },
+      "pattern": [
+        "III",
+        "RCR",
+        "IRI"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:comparator",
+          "en": "Redstone Comparator",
+          "ko": "레드스톤 비교기",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "lighting_remote": [
+    {
+      "file": "lighting_remote",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:lighting_remote",
+        "count": 1,
+        "en": "Wireless Lighting Remote",
+        "ko": "무선 조명 컨트롤 리모컨",
+        "isTag": false,
+        "icon": "/img/items/lighting_remote.png"
+      },
+      "pattern": [
+        " R ",
+        "IGI",
+        " C "
+      ],
+      "key": {
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "G": {
+          "id": "minecraft:glowstone_dust",
+          "en": "Glowstone Dust",
+          "ko": "발광석 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "line_breaker": [
+    {
+      "file": "line_breaker",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:line_breaker",
+        "count": 1,
+        "en": "Broadcast Line Breaker",
+        "ko": "실내·유선 방송 차단기",
+        "isTag": false,
+        "icon": "/img/items/line_breaker.png"
+      },
+      "pattern": [
+        " I ",
+        "CLC",
+        " I "
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "L": {
+          "id": "minecraft:lever",
+          "en": "Lever",
+          "ko": "레버",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "mc_player": [
+    {
+      "file": "mc_player",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:mc_player",
+        "count": 1,
+        "en": "Tape Deck",
+        "ko": "테이프 데크",
+        "isTag": false,
+        "icon": "/img/items/mc_player.png"
+      },
+      "pattern": [
+        "III",
+        "RJR",
+        "CCC"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "J": {
+          "id": "minecraft:jukebox",
+          "en": "Jukebox",
+          "ko": "주크박스",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "multi_connector_2": [
+    {
+      "file": "multi_connector_2",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:multi_connector_2",
+        "count": 1,
+        "en": "2-Channel Cable Connector",
+        "ko": "2채널 멀티 커넥터",
+        "isTag": false,
+        "icon": "/img/items/multi_connector_2.png"
+      },
+      "pattern": [
+        "C C",
+        " I "
+      ],
+      "key": {
+        "C": {
+          "id": "broadcaststation:cable_connector",
+          "en": "Cable Connector",
+          "ko": "케이블 커넥터",
+          "isTag": false,
+          "icon": "/img/items/cable_connector.png"
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "multi_connector_4": [
+    {
+      "file": "multi_connector_4",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:multi_connector_4",
+        "count": 1,
+        "en": "4-Channel Cable Connector",
+        "ko": "4채널 멀티 커넥터",
+        "isTag": false,
+        "icon": "/img/items/multi_connector_4.png"
+      },
+      "pattern": [
+        "C C",
+        " I ",
+        "C C"
+      ],
+      "key": {
+        "C": {
+          "id": "broadcaststation:cable_connector",
+          "en": "Cable Connector",
+          "ko": "케이블 커넥터",
+          "isTag": false,
+          "icon": "/img/items/cable_connector.png"
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "on_air_sign": [
+    {
+      "file": "on_air_sign",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:on_air_sign",
+        "count": 1,
+        "en": "ON AIR Sign",
+        "ko": "ON AIR 전광판",
+        "isTag": false,
+        "icon": "/img/items/on_air_sign.png"
+      },
+      "pattern": [
+        "III",
+        "GLG",
+        "III"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "G": {
+          "id": "minecraft:red_stained_glass",
+          "en": "Red Stained Glass",
+          "ko": "빨간색 색유리",
+          "isTag": false,
+          "icon": null
+        },
+        "L": {
+          "id": "minecraft:redstone_lamp",
+          "en": "Redstone Lamp",
+          "ko": "레드스톤 조명",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "pa_speaker": [
+    {
+      "file": "pa_speaker",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:pa_speaker",
+        "count": 1,
+        "en": "Indoor PA Speaker",
+        "ko": "실내방송 스피커",
+        "isTag": false,
+        "icon": "/img/items/pa_speaker.png"
+      },
+      "pattern": [
+        "III",
+        "INR",
+        "III"
+      ],
+      "key": {
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "N": {
+          "id": "minecraft:note_block",
+          "en": "Note Block",
+          "ko": "소리 블록",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "portable_radio": [
+    {
+      "file": "portable_radio",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:portable_radio",
+        "count": 1,
+        "en": "Portable FM Radio",
+        "ko": "휴대용 FM 라디오",
+        "isTag": false,
+        "icon": "/img/items/portable_radio.png"
+      },
+      "pattern": [
+        " L ",
+        "INR",
+        " I "
+      ],
+      "key": {
+        "L": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "N": {
+          "id": "minecraft:note_block",
+          "en": "Note Block",
+          "ko": "소리 블록",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "portable_transmitter": [
+    {
+      "file": "portable_transmitter",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:portable_transmitter",
+        "count": 1,
+        "en": "Portable Broadcast Transmitter",
+        "ko": "휴대용 방송 송신기",
+        "isTag": false,
+        "icon": "/img/items/portable_transmitter.png"
+      },
+      "pattern": [
+        " L ",
+        "ICR",
+        " I "
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "L": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "radio": [
+    {
+      "file": "radio",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:radio",
+        "count": 1,
+        "en": "FM Radio",
+        "ko": "FM 라디오",
+        "isTag": false,
+        "icon": "/img/items/radio.png"
+      },
+      "pattern": [
+        " L ",
+        "PNP",
+        "PRP"
+      ],
+      "key": {
+        "L": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "P": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "N": {
+          "id": "minecraft:note_block",
+          "en": "Note Block",
+          "ko": "소리 블록",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "relay_station": [
+    {
+      "file": "relay_station",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:relay_station",
+        "count": 1,
+        "en": "Broadcast Relay",
+        "ko": "방송 중계기",
+        "isTag": false,
+        "icon": "/img/items/relay_station.png"
+      },
+      "pattern": [
+        "LRL",
+        "ITI",
+        "CRC"
+      ],
+      "key": {
+        "L": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:repeater",
+          "en": "Redstone Repeater",
+          "ko": "레드스톤 중계기",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "T": {
+          "id": "broadcaststation:transmitter",
+          "en": "Broadcast Transmitter",
+          "ko": "방송 송출기",
+          "isTag": false,
+          "icon": "/img/items/transmitter.png"
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "reporter_earpiece": [
+    {
+      "file": "reporter_earpiece",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:reporter_earpiece",
+        "count": 1,
+        "en": "Field Reporter Earpiece",
+        "ko": "현장 기자용 수신 이어폰",
+        "isTag": false,
+        "icon": "/img/items/reporter_earpiece.png"
+      },
+      "pattern": [
+        " A ",
+        "I C",
+        " R "
+      ],
+      "key": {
+        "A": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "rf_meter": [
+    {
+      "file": "rf_meter",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:rf_meter",
+        "count": 1,
+        "en": "Portable RF Field Meter",
+        "ko": "휴대용 전파 측정기 (RF 미터)",
+        "isTag": false,
+        "icon": "/img/items/rf_meter.png"
+      },
+      "pattern": [
+        " C ",
+        "IGI",
+        " R "
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "G": {
+          "id": "minecraft:glass_pane",
+          "en": "Glass Pane",
+          "ko": "유리판",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:compass",
+          "en": "Compass",
+          "ko": "나침반",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "sound_mixer": [
+    {
+      "file": "sound_mixer",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:sound_mixer",
+        "count": 1,
+        "en": "Sound Mixer",
+        "ko": "사운드 믹서",
+        "isTag": false,
+        "icon": "/img/items/sound_mixer.png"
+      },
+      "pattern": [
+        "CCC",
+        "RNR",
+        "III"
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:comparator",
+          "en": "Redstone Comparator",
+          "ko": "레드스톤 비교기",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "N": {
+          "id": "minecraft:note_block",
+          "en": "Note Block",
+          "ko": "소리 블록",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "sound_pad": [
+    {
+      "file": "sound_pad",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:sound_pad",
+        "count": 1,
+        "en": "Studio Sound Effects Pad",
+        "ko": "스튜디오 효과음 사운드 패드",
+        "isTag": false,
+        "icon": "/img/items/sound_pad.png"
+      },
+      "pattern": [
+        "NNN",
+        "IRI",
+        "CCC"
+      ],
+      "key": {
+        "N": {
+          "id": "minecraft:note_block",
+          "en": "Note Block",
+          "ko": "소리 블록",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "studio_light": [
+    {
+      "file": "studio_light",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:studio_light",
+        "count": 2,
+        "en": "Studio & Stage Ceiling Light",
+        "ko": "천장형 스튜디오·공연 조명",
+        "isTag": false,
+        "icon": "/img/items/studio_light.png"
+      },
+      "pattern": [
+        " C ",
+        "IGI",
+        " R "
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "G": {
+          "id": "minecraft:glowstone",
+          "en": "Glowstone",
+          "ko": "발광석",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "studio_timer": [
+    {
+      "file": "studio_timer",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:studio_timer",
+        "count": 1,
+        "en": "Studio Timer",
+        "ko": "스튜디오 타이머",
+        "isTag": false,
+        "icon": "/img/items/studio_timer.png"
+      },
+      "pattern": [
+        "III",
+        "RCR",
+        "III"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:clock",
+          "en": "Clock",
+          "ko": "시계",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "switcher_remote": [
+    {
+      "file": "switcher_remote",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:switcher_remote",
+        "count": 1,
+        "en": "Switcher Remote",
+        "ko": "스위처 리모컨",
+        "isTag": false,
+        "icon": "/img/items/switcher_remote.png"
+      },
+      "pattern": [
+        " R ",
+        " I ",
+        " C "
+      ],
+      "key": {
+        "R": {
+          "id": "minecraft:redstone_torch",
+          "en": "Redstone Torch",
+          "ko": "레드스톤 횃불",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "tape_workbench": [
+    {
+      "file": "tape_workbench",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:tape_workbench",
+        "count": 1,
+        "en": "Tape Workbench",
+        "ko": "테이프 작업대",
+        "isTag": false,
+        "icon": "/img/items/tape_workbench.png"
+      },
+      "pattern": [
+        "III",
+        "RWR",
+        " S "
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "W": {
+          "id": "minecraft:crafting_table",
+          "en": "Crafting Table",
+          "ko": "제작대",
+          "isTag": false,
+          "icon": null
+        },
+        "S": {
+          "id": "minecraft:smooth_stone",
+          "en": "Smooth Stone",
+          "ko": "매끄러운 돌",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "teleprompter": [
+    {
+      "file": "teleprompter",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:teleprompter",
+        "count": 1,
+        "en": "News Anchor Teleprompter",
+        "ko": "뉴스 앵커 프롬프터",
+        "isTag": false,
+        "icon": "/img/items/teleprompter.png"
+      },
+      "pattern": [
+        " G ",
+        "IRI",
+        " I "
+      ],
+      "key": {
+        "G": {
+          "id": "minecraft:glass_pane",
+          "en": "Glass Pane",
+          "ko": "유리판",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "transmitter": [
+    {
+      "file": "transmitter",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:transmitter",
+        "count": 1,
+        "en": "Broadcast Transmitter",
+        "ko": "방송 송출기",
+        "isTag": false,
+        "icon": "/img/items/transmitter.png"
+      },
+      "pattern": [
+        " L ",
+        "RCR",
+        " I "
+      ],
+      "key": {
+        "L": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_block",
+          "en": "Block of Copper",
+          "ko": "구리 블록",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "tv_antenna": [
+    {
+      "file": "tv_antenna",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:tv_antenna",
+        "count": 1,
+        "en": "TV Antenna",
+        "ko": "수신 안테나",
+        "isTag": false,
+        "icon": "/img/items/tv_antenna.png"
+      },
+      "pattern": [
+        " I ",
+        " I ",
+        " L "
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_bars",
+          "en": "Iron Bars",
+          "ko": "철창",
+          "isTag": false,
+          "icon": null
+        },
+        "L": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "tv": [
+    {
+      "file": "tv",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:tv",
+        "count": 1,
+        "en": "CRT TV",
+        "ko": "TV",
+        "isTag": false,
+        "icon": "/img/items/tv.png"
+      },
+      "pattern": [
+        "III",
+        "IGI",
+        "RCR"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "G": {
+          "id": "minecraft:glass_pane",
+          "en": "Glass Pane",
+          "ko": "유리판",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "vcr": [
+    {
+      "file": "vcr",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:vcr",
+        "count": 1,
+        "en": "VCR Deck",
+        "ko": "VCR",
+        "isTag": false,
+        "icon": "/img/items/vcr.png"
+      },
+      "pattern": [
+        "III",
+        "RCR",
+        "SSS"
+      ],
+      "key": {
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "S": {
+          "id": "minecraft:smooth_stone_slab",
+          "en": "Smooth Stone Slab",
+          "ko": "매끄러운 돌 반 블록",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "video_switcher": [
+    {
+      "file": "video_switcher",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:video_switcher",
+        "count": 1,
+        "en": "Video Switcher",
+        "ko": "비디오 스위처",
+        "isTag": false,
+        "icon": "/img/items/video_switcher.png"
+      },
+      "pattern": [
+        "BBB",
+        "RCR",
+        "III"
+      ],
+      "key": {
+        "B": {
+          "id": "minecraft:stone_button",
+          "en": "Stone Button",
+          "ko": "돌 버튼",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:repeater",
+          "en": "Redstone Repeater",
+          "ko": "레드스톤 중계기",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "minecraft:comparator",
+          "en": "Redstone Comparator",
+          "ko": "레드스톤 비교기",
+          "isTag": false,
+          "icon": null
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "wireless_camera": [
+    {
+      "file": "wireless_camera",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:wireless_camera",
+        "count": 1,
+        "en": "Handheld Wireless Camera",
+        "ko": "휴대용 무선 카메라",
+        "isTag": false,
+        "icon": "/img/items/wireless_camera.png"
+      },
+      "pattern": [
+        " L ",
+        "GCG",
+        "IRI"
+      ],
+      "key": {
+        "G": {
+          "id": "minecraft:glass_pane",
+          "en": "Glass Pane",
+          "ko": "유리판",
+          "isTag": false,
+          "icon": null
+        },
+        "L": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "C": {
+          "id": "broadcaststation:camera",
+          "en": "Studio Camera",
+          "ko": "방송 카메라",
+          "isTag": false,
+          "icon": "/img/items/camera.png"
+        },
+        "I": {
+          "id": "minecraft:iron_ingot",
+          "en": "Iron Ingot",
+          "ko": "철 주괴",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ],
+  "wireless_mic": [
+    {
+      "file": "wireless_mic",
+      "type": "minecraft:crafting_shaped",
+      "result": {
+        "id": "broadcaststation:wireless_mic",
+        "count": 1,
+        "en": "Handheld Wireless Microphone",
+        "ko": "휴대용 무선 마이크",
+        "isTag": false,
+        "icon": "/img/items/wireless_mic.png"
+      },
+      "pattern": [
+        " W ",
+        "RCR",
+        " L "
+      ],
+      "key": {
+        "C": {
+          "id": "minecraft:copper_ingot",
+          "en": "Copper Ingot",
+          "ko": "구리 주괴",
+          "isTag": false,
+          "icon": null
+        },
+        "W": {
+          "id": "minecraft:black_wool",
+          "en": "Black Wool",
+          "ko": "검은색 양털",
+          "isTag": false,
+          "icon": null
+        },
+        "R": {
+          "id": "minecraft:redstone",
+          "en": "Redstone Dust",
+          "ko": "레드스톤 가루",
+          "isTag": false,
+          "icon": null
+        },
+        "L": {
+          "id": "minecraft:lightning_rod",
+          "en": "Lightning Rod",
+          "ko": "피뢰침",
+          "isTag": false,
+          "icon": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,939 @@
+{
+  "camera": {
+    "id": "camera",
+    "fullId": "broadcaststation:camera",
+    "type": "block",
+    "category": "video",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Studio Camera",
+      "ko": "방송 카메라"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/camera.png",
+    "iconSource": "assets/broadcaststation/textures/block/camera_lens_on.png",
+    "hasRecipe": true
+  },
+  "video_switcher": {
+    "id": "video_switcher",
+    "fullId": "broadcaststation:video_switcher",
+    "type": "block",
+    "category": "video",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Video Switcher",
+      "ko": "비디오 스위처"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/video_switcher.png",
+    "iconSource": "assets/broadcaststation/textures/block/video_switcher_side.png",
+    "hasRecipe": true
+  },
+  "switcher_remote": {
+    "id": "switcher_remote",
+    "fullId": "broadcaststation:switcher_remote",
+    "type": "item",
+    "category": "video",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Switcher Remote",
+      "ko": "스위처 리모컨"
+    },
+    "tooltip": {
+      "en": [
+        "✔ Switcher: %1$s",
+        "Unlinked"
+      ],
+      "ko": [
+        "✔ 스위처: %1$s",
+        "미연동"
+      ]
+    },
+    "icon": "/img/items/switcher_remote.png",
+    "iconSource": "assets/broadcaststation/textures/item/switcher_remote.png",
+    "hasRecipe": true
+  },
+  "chroma_key_screen": {
+    "id": "chroma_key_screen",
+    "fullId": "broadcaststation:chroma_key_screen",
+    "type": "block",
+    "category": "video",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Studio Chroma Key Screen",
+      "ko": "스튜디오 크로마키 스크린"
+    },
+    "tooltip": {
+      "en": [
+        "Matte studio backdrop for live keying. Shift+Right-click to toggle connected Green/Blue."
+      ],
+      "ko": [
+        "생방송 실시간 합성을 위한 무광 크로마키 배경. 빈손 Shift+우클릭으로 연결된 스크린 전체 그린/블루 전환."
+      ]
+    },
+    "icon": "/img/items/chroma_key_screen.png",
+    "iconSource": "assets/broadcaststation/textures/block/chroma_key_green.png",
+    "hasRecipe": true
+  },
+  "desk_mic": {
+    "id": "desk_mic",
+    "fullId": "broadcaststation:desk_mic",
+    "type": "block",
+    "category": "audio",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Desk Microphone",
+      "ko": "탁상형 마이크"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/desk_mic.png",
+    "iconSource": "assets/broadcaststation/textures/block/camera_body.png",
+    "hasRecipe": true
+  },
+  "ceiling_mic": {
+    "id": "ceiling_mic",
+    "fullId": "broadcaststation:ceiling_mic",
+    "type": "block",
+    "category": "audio",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Ceiling Microphone",
+      "ko": "천장형 마이크"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/ceiling_mic.png",
+    "iconSource": "assets/broadcaststation/textures/block/camera_body.png",
+    "hasRecipe": true
+  },
+  "sound_mixer": {
+    "id": "sound_mixer",
+    "fullId": "broadcaststation:sound_mixer",
+    "type": "block",
+    "category": "audio",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Sound Mixer",
+      "ko": "사운드 믹서"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/sound_mixer.png",
+    "iconSource": "assets/broadcaststation/textures/block/mixer_side.png",
+    "hasRecipe": true
+  },
+  "sound_pad": {
+    "id": "sound_pad",
+    "fullId": "broadcaststation:sound_pad",
+    "type": "block",
+    "category": "audio",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Studio Sound Effects Pad",
+      "ko": "스튜디오 효과음 사운드 패드"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/sound_pad.png",
+    "iconSource": "assets/broadcaststation/textures/block/mixer_side.png",
+    "hasRecipe": true
+  },
+  "transmitter": {
+    "id": "transmitter",
+    "fullId": "broadcaststation:transmitter",
+    "type": "block",
+    "category": "wireless",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Broadcast Transmitter",
+      "ko": "방송 송출기"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/transmitter.png",
+    "iconSource": "assets/broadcaststation/textures/block/transmitter_front_on.png",
+    "hasRecipe": true
+  },
+  "relay_station": {
+    "id": "relay_station",
+    "fullId": "broadcaststation:relay_station",
+    "type": "block",
+    "category": "wireless",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Broadcast Relay",
+      "ko": "방송 중계기"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/relay_station.png",
+    "iconSource": "assets/broadcaststation/textures/block/transmitter_front_off.png",
+    "hasRecipe": true
+  },
+  "field_transmitter": {
+    "id": "field_transmitter",
+    "fullId": "broadcaststation:field_transmitter",
+    "type": "block",
+    "category": "wireless",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Broadcast Field Transmitter",
+      "ko": "방송용 현장 송신기"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/field_transmitter.png",
+    "iconSource": "assets/broadcaststation/textures/block/transmitter_front_on.png",
+    "hasRecipe": true
+  },
+  "portable_transmitter": {
+    "id": "portable_transmitter",
+    "fullId": "broadcaststation:portable_transmitter",
+    "type": "block",
+    "category": "wireless",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Portable Broadcast Transmitter",
+      "ko": "휴대용 방송 송신기"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/portable_transmitter.png",
+    "iconSource": "assets/broadcaststation/textures/block/transmitter_front_on.png",
+    "hasRecipe": true
+  },
+  "broadcast_receiver": {
+    "id": "broadcast_receiver",
+    "fullId": "broadcaststation:broadcast_receiver",
+    "type": "block",
+    "category": "wireless",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Broadcast Receiver",
+      "ko": "방송용 수신기"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/broadcast_receiver.png",
+    "iconSource": "assets/broadcaststation/textures/block/broadcast_receiver_front_on.png",
+    "hasRecipe": true
+  },
+  "rf_meter": {
+    "id": "rf_meter",
+    "fullId": "broadcaststation:rf_meter",
+    "type": "item",
+    "category": "wireless",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Portable RF Field Meter",
+      "ko": "휴대용 전파 측정기 (RF 미터)"
+    },
+    "tooltip": {
+      "en": [
+        "Right-click: Power ON/OFF, Shift+Right-click: Switch TV/FM band",
+        "● SCANNING ON",
+        "○ POWER OFF"
+      ],
+      "ko": [
+        "우클릭: 전원 ON/OFF | Shift+우클릭: TV/FM 대역 전환",
+        "● 스캔 활성화됨",
+        "○ 전원 꺼짐"
+      ]
+    },
+    "icon": "/img/items/rf_meter.png",
+    "iconSource": "assets/broadcaststation/textures/item/rf_meter.png",
+    "hasRecipe": true
+  },
+  "tv": {
+    "id": "tv",
+    "fullId": "broadcaststation:tv",
+    "type": "block",
+    "category": "reception",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "CRT TV",
+      "ko": "TV"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/tv.png",
+    "iconSource": "assets/broadcaststation/textures/block/screen_off.png",
+    "hasRecipe": true
+  },
+  "tv_antenna": {
+    "id": "tv_antenna",
+    "fullId": "broadcaststation:tv_antenna",
+    "type": "block",
+    "category": "reception",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "TV Antenna",
+      "ko": "수신 안테나"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/tv_antenna.png",
+    "iconSource": "assets/broadcaststation/textures/block/camera_body.png",
+    "hasRecipe": true
+  },
+  "radio": {
+    "id": "radio",
+    "fullId": "broadcaststation:radio",
+    "type": "block",
+    "category": "reception",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "FM Radio",
+      "ko": "FM 라디오"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/radio.png",
+    "iconSource": "assets/broadcaststation/textures/block/radio_front_on.png",
+    "hasRecipe": true
+  },
+  "portable_radio": {
+    "id": "portable_radio",
+    "fullId": "broadcaststation:portable_radio",
+    "type": "item",
+    "category": "reception",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Portable FM Radio",
+      "ko": "휴대용 FM 라디오"
+    },
+    "tooltip": {
+      "en": [
+        "Hold in Main/Offhand while ON to listen personally.",
+        "FM %1$s | %2$s"
+      ],
+      "ko": [
+        "전원을 켠 상태로 손(양손 가능)에 들면 나만 청취합니다.",
+        "FM %1$s | %2$s"
+      ]
+    },
+    "icon": "/img/items/portable_radio.png",
+    "iconSource": "assets/broadcaststation/textures/item/portable_radio.png",
+    "hasRecipe": true
+  },
+  "cable_broadcaster": {
+    "id": "cable_broadcaster",
+    "fullId": "broadcaststation:cable_broadcaster",
+    "type": "block",
+    "category": "catv",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Cable TV Modulator",
+      "ko": "유선 방송기 (CATV 변조기)"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/cable_broadcaster.png",
+    "iconSource": "assets/broadcaststation/textures/block/cable_broadcaster_front.png",
+    "hasRecipe": true
+  },
+  "cable_amplifier": {
+    "id": "cable_amplifier",
+    "fullId": "broadcaststation:cable_amplifier",
+    "type": "block",
+    "category": "catv",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "CATV Signal Amplifier",
+      "ko": "유선방송 신호 증폭기"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/cable_amplifier.png",
+    "iconSource": "assets/broadcaststation/textures/block/cable_amplifier_front.png",
+    "hasRecipe": true
+  },
+  "catv_connector": {
+    "id": "catv_connector",
+    "fullId": "broadcaststation:catv_connector",
+    "type": "block",
+    "category": "catv",
+    "hasMenu": false,
+    "legacy": true,
+    "name": {
+      "en": "CATV Coax Connector",
+      "ko": "유선방송 전용 커넥터"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/catv_connector.png",
+    "iconSource": "assets/broadcaststation/textures/block/catv_connector.png",
+    "hasRecipe": true
+  },
+  "pa_speaker": {
+    "id": "pa_speaker",
+    "fullId": "broadcaststation:pa_speaker",
+    "type": "block",
+    "category": "pa",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Indoor PA Speaker",
+      "ko": "실내방송 스피커"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/pa_speaker.png",
+    "iconSource": "assets/broadcaststation/textures/block/pa_speaker_front.png",
+    "hasRecipe": true
+  },
+  "line_breaker": {
+    "id": "line_breaker",
+    "fullId": "broadcaststation:line_breaker",
+    "type": "block",
+    "category": "pa",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Broadcast Line Breaker",
+      "ko": "실내·유선 방송 차단기"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/line_breaker.png",
+    "iconSource": "assets/broadcaststation/textures/block/line_breaker_pass.png",
+    "hasRecipe": true
+  },
+  "tape_workbench": {
+    "id": "tape_workbench",
+    "fullId": "broadcaststation:tape_workbench",
+    "type": "block",
+    "category": "tapes",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Tape Workbench",
+      "ko": "테이프 작업대"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/tape_workbench.png",
+    "iconSource": "assets/broadcaststation/textures/block/tape_workbench_front.png",
+    "hasRecipe": true
+  },
+  "blank_tape": {
+    "id": "blank_tape",
+    "fullId": "broadcaststation:blank_tape",
+    "type": "item",
+    "category": "tapes",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Blank Tape",
+      "ko": "공테이프"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/blank_tape.png",
+    "iconSource": "assets/broadcaststation/textures/item/tape_blank.png",
+    "hasRecipe": true
+  },
+  "recorded_tape": {
+    "id": "recorded_tape",
+    "fullId": "broadcaststation:recorded_tape",
+    "type": "item",
+    "category": "tapes",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Recorded Tape",
+      "ko": "녹화 테이프"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/recorded_tape.png",
+    "iconSource": "assets/broadcaststation/textures/item/tape_variety.png",
+    "hasRecipe": false
+  },
+  "mc_player": {
+    "id": "mc_player",
+    "fullId": "broadcaststation:mc_player",
+    "type": "block",
+    "category": "tapes",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Tape Deck",
+      "ko": "테이프 데크"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/mc_player.png",
+    "iconSource": "assets/broadcaststation/textures/block/mc_player_front_idle.png",
+    "hasRecipe": true
+  },
+  "vcr": {
+    "id": "vcr",
+    "fullId": "broadcaststation:vcr",
+    "type": "block",
+    "category": "tapes",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "VCR Deck",
+      "ko": "VCR"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/vcr.png",
+    "iconSource": "assets/broadcaststation/textures/block/vcr_stand_front_idle.png",
+    "hasRecipe": true
+  },
+  "computer": {
+    "id": "computer",
+    "fullId": "broadcaststation:computer",
+    "type": "block",
+    "category": "tapes",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Broadcast Computer",
+      "ko": "방송 컴퓨터"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/computer.png",
+    "iconSource": "assets/broadcaststation/textures/block/computer_front_1.png",
+    "hasRecipe": true
+  },
+  "auto_ticker": {
+    "id": "auto_ticker",
+    "fullId": "broadcaststation:auto_ticker",
+    "type": "block",
+    "category": "graphics",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Auto Ticker",
+      "ko": "자동 자막기"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/auto_ticker.png",
+    "iconSource": "assets/broadcaststation/textures/block/auto_ticker_front.png",
+    "hasRecipe": true
+  },
+  "teleprompter": {
+    "id": "teleprompter",
+    "fullId": "broadcaststation:teleprompter",
+    "type": "block",
+    "category": "graphics",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "News Anchor Teleprompter",
+      "ko": "뉴스 앵커 프롬프터"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/teleprompter.png",
+    "iconSource": "assets/broadcaststation/textures/block/teleprompter_monitor.png",
+    "hasRecipe": true
+  },
+  "on_air_sign": {
+    "id": "on_air_sign",
+    "fullId": "broadcaststation:on_air_sign",
+    "type": "block",
+    "category": "graphics",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "ON AIR Sign",
+      "ko": "ON AIR 전광판"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/on_air_sign.png",
+    "iconSource": "assets/broadcaststation/textures/block/on_air_on.png",
+    "hasRecipe": true
+  },
+  "studio_timer": {
+    "id": "studio_timer",
+    "fullId": "broadcaststation:studio_timer",
+    "type": "block",
+    "category": "graphics",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Studio Timer",
+      "ko": "스튜디오 타이머"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/studio_timer.png",
+    "iconSource": "assets/broadcaststation/textures/block/screen_off.png",
+    "hasRecipe": true
+  },
+  "studio_light": {
+    "id": "studio_light",
+    "fullId": "broadcaststation:studio_light",
+    "type": "block",
+    "category": "lighting",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Studio & Stage Ceiling Light",
+      "ko": "천장형 스튜디오·공연 조명"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/studio_light.png",
+    "iconSource": "assets/broadcaststation/textures/block/camera_body.png",
+    "hasRecipe": true
+  },
+  "lighting_controller": {
+    "id": "lighting_controller",
+    "fullId": "broadcaststation:lighting_controller",
+    "type": "block",
+    "category": "lighting",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Lighting Control Console",
+      "ko": "벽걸이 조명 조정 콘솔"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/lighting_controller.png",
+    "iconSource": "assets/broadcaststation/textures/block/lighting_controller_front_on.png",
+    "hasRecipe": true
+  },
+  "lighting_remote": {
+    "id": "lighting_remote",
+    "fullId": "broadcaststation:lighting_remote",
+    "type": "item",
+    "category": "lighting",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Wireless Lighting Remote",
+      "ko": "무선 조명 컨트롤 리모컨"
+    },
+    "tooltip": {
+      "en": [
+        "Right-click to open wireless Studio/Stage Lighting Console",
+        "Target: ALL Groups",
+        "Target: Group #%1$s"
+      ],
+      "ko": [
+        "우클릭하여 무선 조명 콘솔 열기 (스튜디오·공연용)",
+        "대상: 전체 그룹",
+        "대상: %1$s번 그룹"
+      ]
+    },
+    "icon": "/img/items/lighting_remote.png",
+    "iconSource": "assets/broadcaststation/textures/item/lighting_remote.png",
+    "hasRecipe": true
+  },
+  "wireless_camera": {
+    "id": "wireless_camera",
+    "fullId": "broadcaststation:wireless_camera",
+    "type": "block",
+    "category": "field",
+    "hasMenu": true,
+    "legacy": false,
+    "name": {
+      "en": "Handheld Wireless Camera",
+      "ko": "휴대용 무선 카메라"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/wireless_camera.png",
+    "iconSource": "assets/broadcaststation/textures/block/camera_lens_on.png",
+    "hasRecipe": true
+  },
+  "wireless_mic": {
+    "id": "wireless_mic",
+    "fullId": "broadcaststation:wireless_mic",
+    "type": "block",
+    "category": "field",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Handheld Wireless Microphone",
+      "ko": "휴대용 무선 마이크"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/wireless_mic.png",
+    "iconSource": "assets/broadcaststation/textures/block/camera_body.png",
+    "hasRecipe": true
+  },
+  "bodypack_mic": {
+    "id": "bodypack_mic",
+    "fullId": "broadcaststation:bodypack_mic",
+    "type": "item",
+    "category": "field",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Wearable Bodypack Wireless Mic",
+      "ko": "착용형 바디팩 무선 마이크"
+    },
+    "tooltip": {
+      "en": [
+        "Right-click to wear, Shift+Click air to mute, Shift+Click RX/TX to pair"
+      ],
+      "ko": [
+        "우클릭 착용 | Shift+허공 우클릭 음소거 | Shift+수신기/송신기 우클릭 페어링"
+      ]
+    },
+    "icon": "/img/items/bodypack_mic.png",
+    "iconSource": "assets/broadcaststation/textures/item/bodypack_mic.png",
+    "hasRecipe": true
+  },
+  "reporter_earpiece": {
+    "id": "reporter_earpiece",
+    "fullId": "broadcaststation:reporter_earpiece",
+    "type": "item",
+    "category": "field",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Field Reporter Earpiece",
+      "ko": "현장 기자용 수신 이어폰"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/reporter_earpiece.png",
+    "iconSource": "assets/broadcaststation/textures/item/reporter_earpiece.png",
+    "hasRecipe": true
+  },
+  "battery_charger": {
+    "id": "battery_charger",
+    "fullId": "broadcaststation:battery_charger",
+    "type": "block",
+    "category": "field",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Battery Charging Station",
+      "ko": "배터리 충전 스테이션"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/battery_charger.png",
+    "iconSource": "assets/broadcaststation/textures/block/battery_charger_front_off.png",
+    "hasRecipe": true
+  },
+  "broadcast_cable": {
+    "id": "broadcast_cable",
+    "fullId": "broadcaststation:broadcast_cable",
+    "type": "item",
+    "category": "cables",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Standard Cable",
+      "ko": "일반 케이블"
+    },
+    "tooltip": {
+      "en": [
+        "Standard Studio & CATV Cable (~64m clean CATV)"
+      ],
+      "ko": [
+        "표준 스튜디오·유선 겸용 케이블 (유선 도달 ~64m)"
+      ]
+    },
+    "icon": "/img/items/broadcast_cable.png",
+    "iconSource": "assets/broadcaststation/textures/item/broadcast_cable.png",
+    "hasRecipe": true
+  },
+  "coaxial_cable": {
+    "id": "coaxial_cable",
+    "fullId": "broadcaststation:coaxial_cable",
+    "type": "item",
+    "category": "cables",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Coaxial Cable",
+      "ko": "동축 케이블"
+    },
+    "tooltip": {
+      "en": [
+        "Shielded Coaxial Cable (2x CATV Reach: ~128m clean)"
+      ],
+      "ko": [
+        "차폐 동축 케이블 (유선 거리 2배 보너스 ~128m)"
+      ]
+    },
+    "icon": "/img/items/coaxial_cable.png",
+    "iconSource": "assets/broadcaststation/textures/item/coaxial_cable.png",
+    "hasRecipe": true
+  },
+  "cable_connector": {
+    "id": "cable_connector",
+    "fullId": "broadcaststation:cable_connector",
+    "type": "block",
+    "category": "cables",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Cable Connector",
+      "ko": "케이블 커넥터"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/cable_connector.png",
+    "iconSource": "assets/broadcaststation/textures/block/cable_connector.png",
+    "hasRecipe": true
+  },
+  "multi_connector_2": {
+    "id": "multi_connector_2",
+    "fullId": "broadcaststation:multi_connector_2",
+    "type": "block",
+    "category": "cables",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "2-Channel Cable Connector",
+      "ko": "2채널 멀티 커넥터"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/multi_connector_2.png",
+    "iconSource": "assets/broadcaststation/textures/block/cable_connector.png",
+    "hasRecipe": true
+  },
+  "multi_connector_4": {
+    "id": "multi_connector_4",
+    "fullId": "broadcaststation:multi_connector_4",
+    "type": "block",
+    "category": "cables",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "4-Channel Cable Connector",
+      "ko": "4채널 멀티 커넥터"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/multi_connector_4.png",
+    "iconSource": "assets/broadcaststation/textures/block/cable_connector.png",
+    "hasRecipe": true
+  },
+  "cable_cutter": {
+    "id": "cable_cutter",
+    "fullId": "broadcaststation:cable_cutter",
+    "type": "item",
+    "category": "cables",
+    "hasMenu": false,
+    "legacy": false,
+    "name": {
+      "en": "Cable Cutter",
+      "ko": "케이블 가위"
+    },
+    "tooltip": {
+      "en": [],
+      "ko": []
+    },
+    "icon": "/img/items/cable_cutter.png",
+    "iconSource": "assets/broadcaststation/textures/item/cable_cutter.png",
+    "hasRecipe": true
+  }
+}

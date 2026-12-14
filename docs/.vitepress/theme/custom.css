@@ -1,0 +1,253 @@
+.pixel-icon {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.VPHero .image-src {
+  width: 160px;
+  height: 160px;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.bs-item-card {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  padding: 16px;
+  margin: 16px 0;
+  background: var(--vp-c-bg-soft);
+}
+
+.bs-item-header {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.bs-item-icon-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  background: var(--vp-c-bg-alt);
+  border: 1px solid var(--vp-c-divider);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bs-item-icon-box img {
+  width: 48px;
+  height: 48px;
+}
+
+.bs-item-meta {
+  flex: 1;
+  min-width: 200px;
+}
+
+.bs-item-title {
+  margin: 0 !important;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.bs-item-sub {
+  color: var(--vp-c-text-2);
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.bs-item-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.bs-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--vp-c-default-soft);
+  color: var(--vp-c-text-1);
+}
+
+.bs-badge-warn {
+  background: var(--vp-c-warning-soft);
+  color: var(--vp-c-warning-1);
+}
+
+.bs-item-tooltips {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--vp-c-divider);
+  font-size: 0.9rem;
+  color: var(--vp-c-text-2);
+}
+
+.bs-item-tooltips p {
+  margin: 4px 0;
+}
+
+.bs-recipe-wrap {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.bs-recipe-box {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  margin: 6px 10px 6px 0;
+  vertical-align: top;
+}
+
+.bs-recipe-type {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+}
+
+.bs-recipe-flow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.bs-crafting-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 52px);
+  grid-template-rows: repeat(3, 52px);
+  gap: 4px;
+  background: var(--vp-c-bg-alt);
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid var(--vp-c-divider);
+}
+
+.bs-slot {
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 4px;
+  background: var(--vp-c-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  text-align: center;
+  position: relative;
+}
+
+.bs-slot img {
+  width: 28px;
+  height: 28px;
+}
+
+.bs-slot-label {
+  font-size: 0.62rem;
+  line-height: 1.05;
+  color: var(--vp-c-text-2);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  word-break: keep-all;
+}
+
+.bs-recipe-arrow {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--vp-c-text-2);
+}
+
+.bs-result-slot {
+  width: 60px;
+  height: 60px;
+  border: 2px solid var(--vp-c-brand-1);
+  border-radius: 6px;
+  background: var(--vp-c-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.bs-result-slot img {
+  width: 36px;
+  height: 36px;
+}
+
+.bs-result-count {
+  position: absolute;
+  bottom: 2px;
+  right: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+  background: var(--vp-c-bg-soft);
+  padding: 0 3px;
+  border-radius: 3px;
+}
+
+.bs-ingredient-legend {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  color: var(--vp-c-text-2);
+}
+
+.bs-grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
+  margin: 14px 0 24px;
+}
+
+.bs-grid-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.bs-grid-card:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-1px);
+}
+
+.bs-grid-card img {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.bs-grid-card-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.bs-grid-card-sub {
+  font-size: 0.74rem;
+  color: var(--vp-c-text-2);
+}

@@ -1,0 +1,18 @@
+{
+  "name": "broadcast-station-wiki",
+  "version": "1.2.0-beta.4",
+  "private": true,
+  "type": "module",
+  "description": "Official bilingual (EN/KO) wiki for the Broadcast Station Minecraft mod",
+  "scripts": {
+    "extract": "node scripts/extract.mjs",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "adm-zip": "^0.5.16",
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  }
+}

@@ -1,0 +1,658 @@
+[
+  {
+    "id": "action_movie_shake",
+    "parent": "root",
+    "icon": "camera",
+    "iconUrl": "/img/items/camera.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Motion Sickness Worthy of an Action Movie",
+      "ko": "액션 영화 뺨치는 멀미"
+    },
+    "description": {
+      "en": "Violently shake the camera angle around",
+      "ko": "카메라 뷰파인더에서 화면을 격렬하게 흔드세요"
+    }
+  },
+  {
+    "id": "blackout_tape",
+    "parent": "record_vcr",
+    "icon": "vcr",
+    "iconUrl": "/img/items/vcr.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Oh My Video!",
+      "ko": "내 비디오!"
+    },
+    "description": {
+      "en": "A power failure interrupted your VCR recording in progress",
+      "ko": "VCR 녹화 도중 정전으로 인해 녹화가 중단되었습니다"
+    }
+  },
+  {
+    "id": "broadcast_ended",
+    "parent": "place_tv",
+    "icon": "tv",
+    "iconUrl": "/img/items/tv.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Wait, It's Already Over?",
+      "ko": "뭐야? 벌써 끝났어?"
+    },
+    "description": {
+      "en": "Watch TV closely until the broadcast abruptly ends",
+      "ko": "TV 바로 앞에서 시청 중 방송이 끝나는 순간을 지켜보세요"
+    }
+  },
+  {
+    "id": "burn_external_tape",
+    "parent": "record_vcr",
+    "icon": "tape_workbench",
+    "iconUrl": "/img/items/tape_workbench.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Where Did You Get This?",
+      "ko": "어디서 구했어?"
+    },
+    "description": {
+      "en": "Burn an external media file onto a tape using the Tape Workbench",
+      "ko": "테이프 작업대에서 외부 미디어 파일을 비디오테이프로 변환하세요"
+    }
+  },
+  {
+    "id": "crucial_scene",
+    "parent": "start_broadcast",
+    "icon": "minecraft:lightning_rod",
+    "iconUrl": "/img/items/minecraft.png",
+    "frame": "goal",
+    "hidden": false,
+    "title": {
+      "en": "It Was a Crucial Scene!",
+      "ko": "중요한 장면이였는데!"
+    },
+    "description": {
+      "en": "Experience RF interference caused by a lightning strike while watching or listening",
+      "ko": "방송 시청·청취 중 번개로 인한 전파 간섭을 겪으세요"
+    }
+  },
+  {
+    "id": "dont_touch_dial",
+    "parent": "place_tv",
+    "icon": "tv",
+    "iconUrl": "/img/items/tv.png",
+    "frame": "goal",
+    "hidden": false,
+    "title": {
+      "en": "Don't Touch That Dial!",
+      "ko": "채널 고정!"
+    },
+    "description": {
+      "en": "Watch a single channel continuously for 10 minutes",
+      "ko": "채널을 돌리지 않고 10분 동안 TV를 시청하세요"
+    }
+  },
+  {
+    "id": "dummy_power",
+    "parent": "root",
+    "icon": "blank_tape",
+    "iconUrl": "/img/items/blank_tape.png",
+    "frame": "task",
+    "hidden": true,
+    "title": {
+      "en": "Is It Plugged In?",
+      "ko": "멍청이!"
+    },
+    "description": {
+      "en": "Try operating a broadcast device without plugging it into power",
+      "ko": "전기가 공급되지 않는 방송 장비를 켜보려 시도하세요"
+    }
+  },
+  {
+    "id": "fire_the_director",
+    "parent": "root",
+    "icon": "video_switcher",
+    "iconUrl": "/img/items/video_switcher.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Fire That Director!",
+      "ko": "저 PD짤라!"
+    },
+    "description": {
+      "en": "Rapidly switch video switcher channels in frantic panic",
+      "ko": "부조정실 스위처 화면을 연속으로 난타하세요"
+    }
+  },
+  {
+    "id": "ghostly_voice",
+    "parent": "sing_for_me",
+    "icon": "wireless_mic",
+    "iconUrl": "/img/items/wireless_mic.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Ghostly Voice",
+      "ko": "귀신의 소리"
+    },
+    "description": {
+      "en": "Pair a wireless microphone to a receiver and speak into it",
+      "ko": "무선 마이크를 수신기에 연결한 뒤 말하세요"
+    }
+  },
+  {
+    "id": "gone_too_far",
+    "parent": "turn_off_anc",
+    "icon": "portable_radio",
+    "iconUrl": "/img/items/portable_radio.png",
+    "frame": "challenge",
+    "hidden": false,
+    "title": {
+      "en": "Gone Too Far!",
+      "ko": "너무 멀리왔어!"
+    },
+    "description": {
+      "en": "Walk with a portable radio until you move completely out of signal range",
+      "ko": "라디오를 들으며 이동하다가 신호가 아예 안 잡힐 때까지 걸어가세요"
+    }
+  },
+  {
+    "id": "jeremy_donaldson",
+    "parent": "start_broadcast",
+    "icon": "auto_ticker",
+    "iconUrl": "/img/items/auto_ticker.png",
+    "frame": "challenge",
+    "hidden": true,
+    "title": {
+      "en": "Good Evening, I'm Jeremy Donaldson.",
+      "ko": "Good Evening, I'm Jeremy Donaldson."
+    },
+    "description": {
+      "en": "Broadcast 'National Nightly News' on the ticker system",
+      "ko": "자막기에 'National Nightly News'를 띄워 송출하세요"
+    }
+  },
+  {
+    "id": "max_power",
+    "parent": "start_broadcast",
+    "icon": "transmitter",
+    "iconUrl": "/img/items/transmitter.png",
+    "frame": "challenge",
+    "hidden": false,
+    "title": {
+      "en": "Just a Little More...",
+      "ko": "조금만 더.."
+    },
+    "description": {
+      "en": "Supply 22.9kV to achieve the maximum 100kW RF output",
+      "ko": "송신기에 22.9kV 특고압을 인가하여 100kW 최대 출력을 달성하세요"
+    }
+  },
+  {
+    "id": "money_down_the_drain",
+    "parent": "wired_together",
+    "icon": "cable_broadcaster",
+    "iconUrl": "/img/items/cable_broadcaster.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Money Down the Drain",
+      "ko": "돈낭비"
+    },
+    "description": {
+      "en": "Receive noisy or degraded signal on a CATV cable TV",
+      "ko": "케이블 TV 화면에 신호 노이즈가 낀 상태를 보세요"
+    }
+  },
+  {
+    "id": "on_air_lit",
+    "parent": "start_broadcast",
+    "icon": "on_air_sign",
+    "iconUrl": "/img/items/on_air_sign.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Going in 5! 4! 3!...",
+      "ko": "Going in 5! 4! 3!..."
+    },
+    "description": {
+      "en": "Light up the studio ON AIR sign",
+      "ko": "스튜디오의 ON AIR 표시등을 점등시키세요"
+    }
+  },
+  {
+    "id": "place_antenna",
+    "parent": "place_tv",
+    "icon": "tv_antenna",
+    "iconUrl": "/img/items/tv_antenna.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Goodbye, Static!",
+      "ko": "잡음에서의 해방"
+    },
+    "description": {
+      "en": "Install a rooftop TV antenna",
+      "ko": "가정용 수신 안테나를 설치하세요"
+    }
+  },
+  {
+    "id": "place_computer",
+    "parent": "place_transmitter",
+    "icon": "computer",
+    "iconUrl": "/img/items/computer.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "24-Hour Non-Stop Garbage",
+      "ko": "24시간 멈추지 않는 쓰레기"
+    },
+    "description": {
+      "en": "Install a broadcast automation computer",
+      "ko": "스케줄 편성 컴퓨터를 설치하세요"
+    }
+  },
+  {
+    "id": "place_relay",
+    "parent": "place_transmitter",
+    "icon": "relay_station",
+    "iconUrl": "/img/items/relay_station.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Over the Horizon",
+      "ko": "어디까지 뻗어가는거에요?"
+    },
+    "description": {
+      "en": "Install a broadcast relay station",
+      "ko": "전파 중계소를 설치하세요"
+    }
+  },
+  {
+    "id": "place_timer",
+    "parent": "root",
+    "icon": "studio_timer",
+    "iconUrl": "/img/items/studio_timer.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "10 Seconds, Everybody!",
+      "ko": "10 Seconds, Everybody!"
+    },
+    "description": {
+      "en": "Install a studio countdown timer",
+      "ko": "스튜디오에 방송 카운트다운 타이머를 설치하세요"
+    }
+  },
+  {
+    "id": "place_transmitter",
+    "parent": "root",
+    "icon": "transmitter",
+    "iconUrl": "/img/items/transmitter.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "You Trapped a Dwarf in a Box!",
+      "ko": "난쟁이를 상자에 가두다니!"
+    },
+    "description": {
+      "en": "Install a broadcast transmitter",
+      "ko": "전파 송신기를 설치하세요"
+    }
+  },
+  {
+    "id": "place_tv",
+    "parent": "root",
+    "icon": "tv",
+    "iconUrl": "/img/items/tv.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "The Idiot Box",
+      "ko": "바보상자"
+    },
+    "description": {
+      "en": "Install a CRT television set",
+      "ko": "TV 수상기를 설치하세요"
+    }
+  },
+  {
+    "id": "pump_this_party",
+    "parent": "sing_for_me",
+    "icon": "sound_mixer",
+    "iconUrl": "/img/items/sound_mixer.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "DJ DJ please pump this party!",
+      "ko": "DJ DJ please pump this party!"
+    },
+    "description": {
+      "en": "Install a broadcast sound mixer",
+      "ko": "사운드 믹서를 설치하세요"
+    }
+  },
+  {
+    "id": "record_vcr",
+    "parent": "place_tv",
+    "icon": "vcr",
+    "iconUrl": "/img/items/vcr.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "The Joy of Rewatching",
+      "ko": "다시 보는 즐거움"
+    },
+    "description": {
+      "en": "Record video footage using a VCR deck",
+      "ko": "VCR 장비로 방송 영상을 녹화하세요"
+    }
+  },
+  {
+    "id": "root",
+    "parent": null,
+    "icon": "broadcast_cable",
+    "iconUrl": "/img/items/broadcast_cable.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "First Steps in Broadcasting",
+      "ko": "전파의 첫걸음"
+    },
+    "description": {
+      "en": "Acquire a broadcast cable or studio equipment",
+      "ko": "동축 케이블이나 방송 장비를 손에 넣으세요"
+    }
+  },
+  {
+    "id": "save_the_dwarf",
+    "parent": "place_transmitter",
+    "icon": "tv",
+    "iconUrl": "/img/items/tv.png",
+    "frame": "goal",
+    "hidden": true,
+    "title": {
+      "en": "Save the Dwarf!",
+      "ko": "난쟁이를 구하자!"
+    },
+    "description": {
+      "en": "Overheat and destroy a TV set with overvoltage",
+      "ko": "과전압으로 TV를 폭발시키세요"
+    }
+  },
+  {
+    "id": "sing_for_me",
+    "parent": "root",
+    "icon": "desk_mic",
+    "iconUrl": "/img/items/desk_mic.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Sing for Me!",
+      "ko": "노래불러 주세요!"
+    },
+    "description": {
+      "en": "Install a broadcast microphone",
+      "ko": "방송용 마이크를 설치하세요"
+    }
+  },
+  {
+    "id": "singing_box",
+    "parent": "place_transmitter",
+    "icon": "radio",
+    "iconUrl": "/img/items/radio.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Singing box",
+      "ko": "노래하는 상자"
+    },
+    "description": {
+      "en": "Switch a broadcast transmitter to FM Radio mode and broadcast",
+      "ko": "송출기를 FM 라디오 모드로 설정해 전파를 송출하세요"
+    }
+  },
+  {
+    "id": "sleeping_box",
+    "parent": "singing_box",
+    "icon": "radio",
+    "iconUrl": "/img/items/radio.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Sleeping box",
+      "ko": "졸음운전 유발 상자"
+    },
+    "description": {
+      "en": "With at least one FM channel on air, keep every radio channel free of music for a full Minecraft day (20 minutes)",
+      "ko": "활성 라디오 채널이 있는 상태에서 하루(20분) 동안 모든 라디오 채널이 노래를 송출하지 않게 두세요"
+    }
+  },
+  {
+    "id": "spectrum_full",
+    "parent": "start_broadcast",
+    "icon": "transmitter",
+    "iconUrl": "/img/items/transmitter.png",
+    "frame": "challenge",
+    "hidden": false,
+    "title": {
+      "en": "Spectrum Full",
+      "ko": "더이상은 안돼!"
+    },
+    "description": {
+      "en": "Occupy all available broadcast frequency channels",
+      "ko": "모든 방송 채널 주파수를 빈틈없이 가득 채우세요"
+    }
+  },
+  {
+    "id": "start_broadcast",
+    "parent": "place_transmitter",
+    "icon": "broadcast_cable",
+    "iconUrl": "/img/items/broadcast_cable.png",
+    "frame": "goal",
+    "hidden": false,
+    "title": {
+      "en": "Not For Broadcast",
+      "ko": "공중파가 아니라 지상파"
+    },
+    "description": {
+      "en": "Broadcast your very first transmission signal",
+      "ko": "송신기를 통해 첫 방송 신호를 송출하세요"
+    }
+  },
+  {
+    "id": "technical_difficulties",
+    "parent": "start_broadcast",
+    "icon": "cable_cutter",
+    "iconUrl": "/img/items/cable_cutter.png",
+    "frame": "goal",
+    "hidden": false,
+    "title": {
+      "en": "Technical Difficulties",
+      "ko": "화면 조정 중"
+    },
+    "description": {
+      "en": "A broadcast was interrupted due to overvoltage fire or cut cables",
+      "ko": "생방송 중 과전압으로 장비가 불타거나 케이블이 절단되어 방송이 중단되었습니다"
+    }
+  },
+  {
+    "id": "told_you_turn_off_anc",
+    "parent": "turn_off_anc",
+    "icon": "portable_radio",
+    "iconUrl": "/img/items/portable_radio.png",
+    "frame": "challenge",
+    "hidden": true,
+    "title": {
+      "en": "Told You to Turn Off ANC!",
+      "ko": "내가 노캔 끄랬지?"
+    },
+    "description": {
+      "en": "Die while walking around listening to a portable radio",
+      "ko": "라디오를 들으면서 걷다가 사망하세요"
+    }
+  },
+  {
+    "id": "turn_off_anc",
+    "parent": "singing_box",
+    "icon": "portable_radio",
+    "iconUrl": "/img/items/portable_radio.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Turn Off ANC, Maybe?",
+      "ko": "노캔은 끄지 그래?"
+    },
+    "description": {
+      "en": "Walk around while listening to a portable radio",
+      "ko": "휴대용 라디오를 청취하면서 걸어 다니세요"
+    }
+  },
+  {
+    "id": "tv_man",
+    "parent": "dont_touch_dial",
+    "icon": "tv",
+    "iconUrl": "/img/items/tv.png",
+    "frame": "challenge",
+    "hidden": false,
+    "title": {
+      "en": "TVman",
+      "ko": "티비맨"
+    },
+    "description": {
+      "en": "Stay in front of a TV for an entire Minecraft day (20 minutes)",
+      "ko": "TV 앞에서 마인크래프트 하루(20분) 동안 머무르세요"
+    }
+  },
+  {
+    "id": "tv_off_air",
+    "parent": "place_tv",
+    "icon": "tv",
+    "iconUrl": "/img/items/tv.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Why Did You Turn On the TV?",
+      "ko": "왜 TV를 켰어?"
+    },
+    "description": {
+      "en": "Turn on the TV when all broadcast channels are off-air",
+      "ko": "모든 채널이 정파 중일 때 TV를 켜보세요"
+    }
+  },
+  {
+    "id": "video_feedback",
+    "parent": "place_tv",
+    "icon": "camera",
+    "iconUrl": "/img/items/camera.png",
+    "frame": "challenge",
+    "hidden": true,
+    "title": {
+      "en": "my TV TV TV TV TV TV like me",
+      "ko": "TV에 TV에 TV를 더해서"
+    },
+    "description": {
+      "en": "Point a camera directly at the TV displaying its feed to create infinite feedback",
+      "ko": "카메라로 자신의 화면이 나오는 TV를 비추어 무한 피드백 루프를 만드세요"
+    }
+  },
+  {
+    "id": "watch_own_tape",
+    "parent": "record_vcr",
+    "icon": "recorded_tape",
+    "iconUrl": "/img/items/recorded_tape.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Is That Me?",
+      "ko": "이게 나야?"
+    },
+    "description": {
+      "en": "Watch or broadcast a tape recorded from a camera",
+      "ko": "카메라로 직접 찍은 테이프를 시청하거나 송출하세요"
+    }
+  },
+  {
+    "id": "where_are_my_earphones",
+    "parent": "turn_off_anc",
+    "icon": "portable_radio",
+    "iconUrl": "/img/items/portable_radio.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Where Are My Earphones?",
+      "ko": "내 이어폰이 어디갔지?"
+    },
+    "description": {
+      "en": "Listen to a portable radio for half a Minecraft day (10 minutes)",
+      "ko": "휴대용 라디오를 반나절(10분) 동안 청취하세요"
+    }
+  },
+  {
+    "id": "who_licensed_this",
+    "parent": "start_broadcast",
+    "icon": "transmitter",
+    "iconUrl": "/img/items/transmitter.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Who Licensed This?!",
+      "ko": "누가 허가 했어!"
+    },
+    "description": {
+      "en": "Experience co-channel RF interference noise or loss of reception",
+      "ko": "채널 간의 전파간섭으로 디버프나 청취불가 상태를 겪으세요"
+    }
+  },
+  {
+    "id": "wired_together",
+    "parent": "root",
+    "icon": "cable_broadcaster",
+    "iconUrl": "/img/items/cable_broadcaster.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Wired Up",
+      "ko": "전기와 함께"
+    },
+    "description": {
+      "en": "Install a CATV Headend Modulator",
+      "ko": "유선 방송기(CATV)를 설치하세요"
+    }
+  },
+  {
+    "id": "you_want_me_to_carry_this",
+    "parent": "root",
+    "icon": "wireless_camera",
+    "iconUrl": "/img/items/wireless_camera.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "You Want Me to Carry This?",
+      "ko": "제가 이걸 들라구요?"
+    },
+    "description": {
+      "en": "Hold a heavy handheld wireless camera in your hand",
+      "ko": "무거운 휴대용 무선 카메라를 손에 드세요"
+    }
+  },
+  {
+    "id": "zero_talking_perfect_music",
+    "parent": "singing_box",
+    "icon": "mc_player",
+    "iconUrl": "/img/items/mc_player.png",
+    "frame": "task",
+    "hidden": false,
+    "title": {
+      "en": "Zero talking perfect music",
+      "ko": "파업중"
+    },
+    "description": {
+      "en": "With at least one FM channel on air, broadcast nothing but music with no voice/talk for a full Minecraft day (20 minutes)",
+      "ko": "활성 라디오 채널이 있는 상태에서 하루(20분) 동안 모든 라디오 방송에서 멘트 없이 노래만 송출하세요"
+    }
+  }
+]
