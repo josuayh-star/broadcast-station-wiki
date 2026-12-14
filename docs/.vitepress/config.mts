@@ -67,7 +67,7 @@ export default defineConfig({
       },
     },
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/josua/broadcast-station' },
+      { icon: 'github', link: 'https://github.com/josuayh-star/Create-Broadcast-Station' },
     ],
   },
 
@@ -83,7 +83,7 @@ export default defineConfig({
           { text: 'Reference', link: '/reference/advancements' },
         ],
         editLink: {
-          pattern: 'https://github.com/josua/broadcast-station-wiki/edit/main/docs/:path',
+          pattern: 'https://github.com/josuayh-star/broadcast-station-wiki/edit/main/docs/:path',
           text: 'Edit this page on GitHub',
         },
         sidebar: [
@@ -146,7 +146,7 @@ export default defineConfig({
           { text: '참고 자료', link: '/ko/reference/advancements' },
         ],
         editLink: {
-          pattern: 'https://github.com/josua/broadcast-station-wiki/edit/main/docs/:path',
+          pattern: 'https://github.com/josuayh-star/broadcast-station-wiki/edit/main/docs/:path',
           text: 'GitHub에서 이 문서 편집하기',
         },
         docFooter: {
