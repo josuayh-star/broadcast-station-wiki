@@ -2,6 +2,8 @@
 
 Tune into live and recorded broadcasts with [CRT TVs](/items/tv), [TV Antennas](/items/tv_antenna), [FM Radios](/items/radio), and [Portable FM Radios](/items/portable_radio).
 
+<WiringDiagram id="tv-radio-reception" />
+
 ## Watching CRT TV
 
 The [CRT TV](/items/tv) runs on **`100–350 V` AC** power and receives terrestrial VHF (`CH 1–13`), [Cable TV (CATV)](/guides/cable-tv), direct studio feeds, or a [VCR Deck](/items/vcr) (`CH 14`).

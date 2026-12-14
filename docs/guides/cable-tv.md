@@ -2,6 +2,8 @@
 
 **Cable TV (CATV)** lets you send up to **13 TV channels (CH 1–13)** over wired cables instead of wireless airwaves. Unlike over-the-air broadcasts, cable TV is immune to weather and lightning storms and does not leak signal into the air.
 
+<WiringDiagram id="cable-tv" />
+
 ## Key Equipment
 
 | Device | Role | Power |

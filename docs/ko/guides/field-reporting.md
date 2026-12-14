@@ -2,6 +2,8 @@
 
 Broadcast Station은 스튜디오 밖에서도 생방송 **현장 취재(ENG)**를 진행할 수 있습니다. 기자는 무선 카메라, 무선 마이크, 수신 이어폰으로 현장 영상과 음성을 [방송용 수신기](/ko/items/broadcast_receiver)로 보내고, [배터리 충전 스테이션](/ko/items/battery_charger)에서 장비를 급속 충전할 수 있습니다.
 
+<WiringDiagram id="field-reporting" />
+
 ## 무선 도달 거리 및 중계 구성
 
 현장 카메라와 마이크는 [방송용 수신기](/ko/items/broadcast_receiver)(영상 `V1`~`V4`, 음성 `A1`~`A4`)로 직접 연결하거나 현장 송신기를 거쳐 중계합니다.

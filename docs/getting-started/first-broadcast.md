@@ -2,6 +2,8 @@
 
 Set up a working live TV broadcast from a studio camera to a living-room TV in four steps.
 
+<WiringDiagram id="basic-broadcast" />
+
 ## What You Need
 
 - 1× [Studio Camera](/items/camera)

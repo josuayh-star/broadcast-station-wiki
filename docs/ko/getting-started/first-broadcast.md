@@ -2,6 +2,8 @@
 
 스튜디오 카메라 촬영부터 거실 TV 시청까지 가장 기본적인 생방송 송출 4단계입니다.
 
+<WiringDiagram id="basic-broadcast" />
+
 ## 준비물
 
 - [방송 카메라](/ko/items/camera) × 1

@@ -2,6 +2,8 @@
 
 [TV](/ko/items/tv), [수신 안테나](/ko/items/tv_antenna), [FM 라디오](/ko/items/radio), [휴대용 FM 라디오](/ko/items/portable_radio)를 통해 지상파 VHF TV, 유선 방송(CATV), FM 라디오를 시청·청취할 수 있습니다.
 
+<WiringDiagram id="tv-radio-reception" />
+
 ## TV 시청하기
 
 [TV](/ko/items/tv)는 **`100~350 V` AC** 전원을 사용하며 지상파 VHF(`CH 1~13`), [유선 방송 (CATV)](/ko/guides/cable-tv), 스튜디오 직결 영상, 또는 [VCR](/ko/items/vcr)(`CH 14`)을 재생합니다.

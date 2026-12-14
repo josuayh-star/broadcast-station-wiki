@@ -2,6 +2,8 @@
 
 Broadcast Station has two wireless systems: **Public Terrestrial Broadcasts** (`CH 1–13` VHF TV and `88.0–108.0 MHz` FM Radio) and **ENG Field Links** for sending live outdoor camera/mic feeds back to your studio. Use the [Portable RF Field Meter](/items/rf_meter) anytime to check signal strength and spot interference.
 
+<WiringDiagram id="wireless-rf" />
+
 ## Broadcast Power Tiers & Voltage
 
 [Broadcast Transmitters](/items/transmitter) accept **`80–35,000 V` AC**, and [Broadcast Relays](/items/relay_station) accept **`80–30,000 V` AC**. Exceeding the voltage limit causes overheating and explosions, while low voltage (`80–110 V`) reduces output range.

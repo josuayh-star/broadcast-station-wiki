@@ -2,6 +2,8 @@
 
 Record live broadcasts or camera footage onto tapes, burn media files from your PC, and run an automated 24-hour station schedule.
 
+<WiringDiagram id="tapes-automation" />
+
 ## 3 Ways to Make a Recorded Tape
 
 A **[Recorded Tape](/items/recorded_tape)** has no crafting recipe—start with a **[Blank Tape](/items/blank_tape)** (crafted in pairs) and record onto it in one of three ways:

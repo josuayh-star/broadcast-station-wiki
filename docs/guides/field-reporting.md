@@ -2,6 +2,8 @@
 
 Broadcast Station supports live **Electronic News Gathering (ENG)** outside the studio. Reporters carry wireless cameras, microphones, and an IFB earpiece to send live video and audio back to a studio [Broadcast Receiver](/items/broadcast_receiver), then recharge gear at a [Battery Charging Station](/items/battery_charger).
 
+<WiringDiagram id="field-reporting" />
+
 ## Wireless Ranges & Relay Setup
 
 Field cameras and mics connect either directly to a [Broadcast Receiver](/items/broadcast_receiver) (`4` video outputs `V1`–`V4`, `4` audio outputs `A1`–`A4`) or through a field relay:

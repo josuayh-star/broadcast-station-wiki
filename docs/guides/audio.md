@@ -2,6 +2,8 @@
 
 Broadcast Station lets you capture live player speech, relay Minecraft world sounds, mix up to 8 audio channels, and trigger live sound effects across TVs, FM radios, PA speakers, and reporter earpieces.
 
+<WiringDiagram id="audio-flow" />
+
 ::: info Simple Voice Chat (Optional)
 - **Installed:** Active microphones pick up live player speech in real time and send it on air.
 - **Not installed:** Live player voice is disabled, while **world sound capture** (mobs, doors, footsteps, weather, explosions) and the [Studio Sound Effects Pad](/items/sound_pad) still work normally.

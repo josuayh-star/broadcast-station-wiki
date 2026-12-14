@@ -2,6 +2,8 @@
 
 The **Indoor PA (Public Address) System** plays live voice announcements, background music, sound effects, and FM radio audio across hallways and rooms using [Indoor PA Speakers](/items/pa_speaker) and [Broadcast Line Breakers](/items/line_breaker).
 
+<WiringDiagram id="pa-system" />
+
 ## Cable-Powered Wiring
 
 - **No AC Wires Needed**: [Indoor PA Speakers](/items/pa_speaker) have no power terminals—each speaker is powered directly over the connected audio cable.

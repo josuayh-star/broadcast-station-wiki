@@ -2,6 +2,8 @@
 
 Build a multi-camera TV studio with live 3D camera feeds, instant production cuts, green/blue-screen compositing, and in-camera tape recording.
 
+<WiringDiagram id="studio-multicam" />
+
 ## Studio Setup
 
 1. **Power your cameras**: Supply **100–350V AC** (**220V** recommended) to each [Studio Camera](/items/camera).

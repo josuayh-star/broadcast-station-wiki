@@ -251,3 +251,125 @@
   font-size: 0.74rem;
   color: var(--vp-c-text-2);
 }
+
+.bs-diagram-wrap {
+  margin: 16px 0 20px;
+  padding: 12px 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background: var(--vp-c-bg-soft);
+}
+
+.bs-diagram-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.bs-diagram-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+
+.bs-diagram-hint {
+  font-size: 0.76rem;
+  color: var(--vp-c-text-3);
+}
+
+.bs-diagram-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bs-diagram-node {
+  cursor: pointer;
+}
+
+.bs-node-rect {
+  fill: var(--vp-c-bg);
+  stroke: var(--vp-c-divider);
+  stroke-width: 1.5;
+  transition: stroke 0.15s;
+}
+
+.bs-diagram-node:hover .bs-diagram-node {
+  cursor: pointer;
+}
+
+.bs-node-rect {
+  stroke: var(--vp-c-brand-1);
+}
+
+.bs-node-label {
+  fill: var(--vp-c-text-1);
+  font-size: 11.5px;
+  font-weight: 600;
+  font-family: var(--vp-font-family-base);
+}
+
+.bs-node-sub {
+  fill: var(--vp-c-text-2);
+  font-size: 9.5px;
+  font-family: var(--vp-font-family-base);
+}
+
+.bs-edge-wired {
+  stroke: var(--vp-c-text-2);
+  stroke-width: 2;
+}
+
+.bs-edge-wireless {
+  stroke: var(--vp-c-brand-1);
+  stroke-width: 2;
+  stroke-dasharray: 5 4;
+}
+
+.bs-arrow-solid {
+  fill: var(--vp-c-text-2);
+}
+
+.bs-arrow-wireless {
+  fill: var(--vp-c-brand-1);
+}
+
+.bs-edge-label {
+  fill: var(--vp-c-text-2);
+  font-size: 10px;
+  font-weight: 600;
+  font-family: var(--vp-font-family-base);
+}
+
+.bs-diagram-legend {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--vp-c-divider);
+  font-size: 0.78rem;
+  color: var(--vp-c-text-2);
+}
+
+.bs-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bs-legend-line {
+  width: 22px;
+  height: 0;
+  display: inline-block;
+}
+
+.bs-legend-solid {
+  border-top: 2px solid var(--vp-c-text-2);
+}
+
+.bs-legend-dashed {
+  border-top: 2px dashed var(--vp-c-brand-1);
+}
