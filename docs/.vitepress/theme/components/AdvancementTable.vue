@@ -6,7 +6,7 @@ import advancementsData from '../../data/advancements.json'
 const { lang } = useData()
 const isKo = computed(() => lang.value.startsWith('ko'))
 
-const list = computed(() => advancementsData as any[])
+const list = computed(() => (advancementsData as any[]).filter((adv) => !adv.hidden))
 
 function frameLabel(frame: string) {
   if (!isKo.value) return frame

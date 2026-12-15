@@ -96,22 +96,6 @@
     }
   },
   {
-    "id": "dummy_power",
-    "parent": "root",
-    "icon": "blank_tape",
-    "iconUrl": "/img/items/blank_tape.png",
-    "frame": "task",
-    "hidden": true,
-    "title": {
-      "en": "Is It Plugged In?",
-      "ko": "멍청이!"
-    },
-    "description": {
-      "en": "Try operating a broadcast device without plugging it into power",
-      "ko": "전기가 공급되지 않는 방송 장비를 켜보려 시도하세요"
-    }
-  },
-  {
     "id": "fire_the_director",
     "parent": "root",
     "icon": "video_switcher",
@@ -157,22 +141,6 @@
     "description": {
       "en": "Walk with a portable radio until you move completely out of signal range",
       "ko": "라디오를 들으며 이동하다가 신호가 아예 안 잡힐 때까지 걸어가세요"
-    }
-  },
-  {
-    "id": "jeremy_donaldson",
-    "parent": "start_broadcast",
-    "icon": "auto_ticker",
-    "iconUrl": "/img/items/auto_ticker.png",
-    "frame": "challenge",
-    "hidden": true,
-    "title": {
-      "en": "Good Evening, I'm Jeremy Donaldson.",
-      "ko": "Good Evening, I'm Jeremy Donaldson."
-    },
-    "description": {
-      "en": "Broadcast 'National Nightly News' on the ticker system",
-      "ko": "자막기에 'National Nightly News'를 띄워 송출하세요"
     }
   },
   {
@@ -368,22 +336,6 @@
     }
   },
   {
-    "id": "save_the_dwarf",
-    "parent": "place_transmitter",
-    "icon": "tv",
-    "iconUrl": "/img/items/tv.png",
-    "frame": "goal",
-    "hidden": true,
-    "title": {
-      "en": "Save the Dwarf!",
-      "ko": "난쟁이를 구하자!"
-    },
-    "description": {
-      "en": "Overheat and destroy a TV set with overvoltage",
-      "ko": "과전압으로 TV를 폭발시키세요"
-    }
-  },
-  {
     "id": "sing_for_me",
     "parent": "root",
     "icon": "desk_mic",
@@ -480,22 +432,6 @@
     }
   },
   {
-    "id": "told_you_turn_off_anc",
-    "parent": "turn_off_anc",
-    "icon": "portable_radio",
-    "iconUrl": "/img/items/portable_radio.png",
-    "frame": "challenge",
-    "hidden": true,
-    "title": {
-      "en": "Told You to Turn Off ANC!",
-      "ko": "내가 노캔 끄랬지?"
-    },
-    "description": {
-      "en": "Die while walking around listening to a portable radio",
-      "ko": "라디오를 들으면서 걷다가 사망하세요"
-    }
-  },
-  {
     "id": "turn_off_anc",
     "parent": "singing_box",
     "icon": "portable_radio",
@@ -541,22 +477,6 @@
     "description": {
       "en": "Turn on the TV when all broadcast channels are off-air",
       "ko": "모든 채널이 정파 중일 때 TV를 켜보세요"
-    }
-  },
-  {
-    "id": "video_feedback",
-    "parent": "place_tv",
-    "icon": "camera",
-    "iconUrl": "/img/items/camera.png",
-    "frame": "challenge",
-    "hidden": true,
-    "title": {
-      "en": "my TV TV TV TV TV TV like me",
-      "ko": "TV에 TV에 TV를 더해서"
-    },
-    "description": {
-      "en": "Point a camera directly at the TV displaying its feed to create infinite feedback",
-      "ko": "카메라로 자신의 화면이 나오는 TV를 비추어 무한 피드백 루프를 만드세요"
     }
   },
   {

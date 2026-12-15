@@ -448,6 +448,7 @@ function main() {
     const id = path.basename(entry.entryName, '.json')
     const a = JSON.parse(zip.readAsText(entry, 'utf8'))
     const d = a.display || {}
+    if (d.hidden) continue
     const titleKey = d.title?.translate || `advancement.${MOD_ID}.${id}.title`
     const descKey = d.description?.translate || `advancement.${MOD_ID}.${id}.desc`
     const iconId = (d.icon?.id || '').replace(`${MOD_ID}:`, '')
